@@ -1,2 +1,2 @@
 # Team Description
-## Summary of Technical Strengths
+### Summary of Technical Strengths

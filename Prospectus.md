@@ -9,7 +9,7 @@
 **Ryan Walt:** Ryan is a Computer Science major with a mathematics minor. He is expected to graduate in April of this year. Ryan plans to work as a full stack developer in Grand Rapids after graduation. Ryan's top languages are Java, Python, and C++, but he is familiar with other languages like JavaScript, HTML, and SQL. Ryan likes data analyzation, and is fairly good with creating algorithms that process large amounts of data. 
 
 ### Anticipation of Growth Areas
-**Douglas W:**
+**Douglas W:** For this project we will be using React Native, something that I am completely unfamiliar with. Mobile development in general is something that I have never done in my coding career but hopefully React Native will bridge the gap there. We will be building a mobile app for both IOS and Android so by using React I will be able to use my minimal JavaScript knowledge as a launch platform to really get into this thing. I hope to leverage all this JavaScript coding to improve myself as a web developer in general while simultaneously learning to use React Native (an awesome emerging technology) as a foothold to get into mobile development. Additionally, we will most likely be using some extensive database interaction via either AWS or Firebase (pending approval from our sponsor) so I will be able to brush up on those technologies as well; both of which I have only remedial experience with.
 
 **Kanoa E:**
 

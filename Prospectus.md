@@ -20,3 +20,13 @@
 # Project Description
 ### Background
 Here in the modern age, the systems that surround employment are becoming more and more complex; finding a job well suited to an individual’s specific set of skills has never been more difficult. Job seekers must wade through numerous websites, questionnaires, and platforms that confuse the user. These current systems are completely out of sync with the real objective of a job seeker: to maximize their employment level and wage by leveraging their unique skill-set. Current platforms like Indeed, LinkedIn, and Glassdoor do little to help guide the user to a job; it is often expected that they will be technology savvy in order to effectively use these resources. This leads to an excess of employers with open positions desperately seeking employees without the tools to locate these positions. We aim to fix this by creating an app that will focus on connecting job seekers to employers by matching applicants to positions based on their capabilities and skills. The app will help users define their skill set to fully flush out their potential as an employee and then push the candidate towards jobs that match their abilities.
+
+# **Relevant Ethical Principles**
+**1.01.** Accept full responsibility for their own work.
+**2.05.** Keep private any confidential information gained in their professional work, where such confidentiality is consistent with the public interest and consistent with the law.
+**3.02.** Ensure proper and achievable goals and objectives for any project on which they work or propose.
+**3.10.** Ensure adequate testing, debugging, and review of software and related documents on which they work.
+**3.11.** Ensure adequate documentation, including significant problems discovered and solutions adopted, for any project on which they work.
+**7.04.** Review the work of others in an objective, candid, and properly-documented way.
+**8.03.** Improve their ability to produce accurate, informative, and well-written documentation.
+**8.04.** Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.

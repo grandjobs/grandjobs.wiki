@@ -5,3 +5,5 @@
 **Kanoa E:** Kanoa is a computer science major. He is applying for the Data Science and Analytics (M.S.) degree at GVSU. He is motivated when working with data. He is familiar with working in Linux, macOS, and Windows, and he is proficient in Java, Python, C/C++, and R. 
 
 **Michael Weir:** Michael is a computer science major actively looking for an internship to finish up his degree at Grand Valley State University. He plans to then start his career within the software development field. He specializes in backend programming relating to applications. His strengths include programming algorithms, data structures and error diagnostics using languages such as java and C/C++. He has also been exposed to languages such as Python and Swift.
+
+**Ryan Walt:** Ryan is a Computer Science major with a mathematics minor. He is expected to graduate in April of this year. Ryan plans to work as a full stack developer in Grand Rapids after graduation. Ryan's top languages are Java, Python, and C++, but he is familiar with other languages like JavaScript, HTML, and SQL. Ryan likes data analyzation, and is fairly good with creating algorithms that process large amounts of data. 

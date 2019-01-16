@@ -24,6 +24,7 @@ Here in the modern age, the systems that surround employment are becoming more a
 # **Relevant Ethical Principles**
 **1.01.** Accept full responsibility for their own work.
 **2.05.** Keep private any confidential information gained in their professional work, where such confidentiality is consistent with the public interest and consistent with the law.
+
 **3.02.** Ensure proper and achievable goals and objectives for any project on which they work or propose.
 **3.10.** Ensure adequate testing, debugging, and review of software and related documents on which they work.
 **3.11.** Ensure adequate documentation, including significant problems discovered and solutions adopted, for any project on which they work.

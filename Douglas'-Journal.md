@@ -10,4 +10,4 @@ Spent an hour and a half going through the *correct github tutorial (still slow 
 ### 1/16/19 (1.5 hours)
 Met with our sponsor to help loosely define some goals for the app for about an hour. Then did some work on the prospectus for about another half hour (background section).
 
-# TOTAL HOURS: 4.5
+# TOTAL HOURS: 6.0

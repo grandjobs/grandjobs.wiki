@@ -7,4 +7,7 @@ Spent some time going through the git bootcamp. I haven't used github too much p
 ### 1/15/19 (2.0 hours)
 Spent an hour and a half going through the *correct github tutorial (still slow going, man git is complicated). Additionally met with the team for 30 minutes to talk about some immediate goals relating to the prospectus and upcoming sponsor meeting. Spent half an hour working on some prospectus info.
 
+### 1/16/19 (1.5 hours)
+Met with our sponsor to help loosely define some goals for the app for about an hour. Then did some work on the prospectus for about another half hour (background section).
+
 # TOTAL HOURS: 4.5

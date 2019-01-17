@@ -6,7 +6,7 @@
 
 **Michael Weir:** Michael is a computer science major actively looking for an internship to finish up his degree at Grand Valley State University. He plans to then start his career within the software development field. He specializes in backend programming relating to applications. His strengths include programming algorithms, data structures and error diagnostics using languages such as java and C/C++. He has also been exposed to languages such as Python and Swift.
 
-**Ryan Walt:** Ryan is a Computer Science major with a mathematics minor. He is expected to graduate in April of this year. Ryan plans to work as a full stack developer in Grand Rapids after graduation. Ryan's top languages are Java, Python, and C++, but he is familiar with other languages like JavaScript, HTML, and SQL. Ryan likes data analyzation, and is fairly good with creating algorithms that process large amounts of data. 
+**Ryan Walt:** Ryan is a Computer Science major with a mathematics minor. He is expected to graduate in April of this year. Ryan plans to work as a full stack developer in Grand Rapids after graduation. Ryan's top languages are Java, Python, and C++, but he is familiar with other languages like JavaScript, HTML, and SQL. Ryan likes data analyzation, and is fairly good with creating algorithms that process large amounts of data. Ryan has also worked with AWS during his internship, so he should be able to bring helpful insight to his team members on how the platform works.
 
 ### Anticipation of Growth Areas
 **Douglas W:** For this project we will be using React Native, something that I am completely unfamiliar with. Mobile development in general is something that I have never done in my coding career but hopefully React Native will bridge the gap there. We will be building a mobile app for both IOS and Android so by using React I will be able to use my minimal JavaScript knowledge as a launch platform to really get into this thing. I hope to leverage all this JavaScript coding to improve myself as a web developer in general while simultaneously learning to use React Native (an awesome emerging technology) as a foothold to get into mobile development. Additionally, we will most likely be using some extensive database interaction via either AWS or Firebase (pending approval from our sponsor) so I will be able to brush up on those technologies as well; both of which I have only remedial experience with.
@@ -15,7 +15,8 @@
 
 **Michael Weir:**
 
-**Ryan Walt:**
+**Ryan Walt:** I have done some mobile development in the past before, but I have never used the react native platform. As always, there will be a little bit of a learning curve with this, but I am sure I can get familiar with the interface quickly. Along with this, we will also be working with JavaScript; this also happens to be a language that I have not had the most experience with. Getting familiar with the language and the platform will be the two biggest hills to climb in the beginning of the project. The good thing about this is that these two skills are in high demand for employers, so hopefully this will make me a more wanted candidate when hunting for jobs. Another area I expect to improve on is my application design. For the most part, I have mainly focused my attention on the functionality of my projects, so switching focus to the actual look and feel of the application should improve my eye for design.
+
 
 # Project Description
 ### Background

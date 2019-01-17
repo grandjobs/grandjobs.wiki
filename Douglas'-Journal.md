@@ -2,12 +2,15 @@
 Started my development journal, confirmed location and time for first meeting with sponsor
 
 ### 1/11/19 (2.0 hours)
-Spent some time going through the git bootcamp. I haven't used github too much previously so this is probably taking me a bit longer than it will for others, but I'm trying to learn all that I can!
+Spent some time going through the git bootcamp. I haven't used GitHub too much previously so this is probably taking me a bit longer than it will for others, but I'm trying to learn all that I can!
 
 ### 1/15/19 (2.0 hours)
-Spent an hour and a half going through the *correct github tutorial (still slow going, man git is complicated). Additionally met with the team for 30 minutes to talk about some immediate goals relating to the prospectus and upcoming sponsor meeting. Spent half an hour working on some prospectus info.
+Spent an hour and a half going through the *correct GitHub tutorial (still slow going, man git is complicated). Additionally met with the team for 30 minutes to talk about some immediate goals relating to the prospectus and upcoming sponsor meeting. Spent half an hour working on some prospectus info.
 
 ### 1/16/19 (1.5 hours)
 Met with our sponsor to help loosely define some goals for the app for about an hour. Then did some work on the prospectus for about another half hour (background section).
 
-# TOTAL HOURS: 6.0
+### 1/17/19 (1.0 hour)
+Virtual meeting with the group to do some more work on the prospectus (finalize/review). I filled out my anticipation of growth section and did some starter work on the anticipated tooling/platforms section.
+
+# TOTAL HOURS: 7.0

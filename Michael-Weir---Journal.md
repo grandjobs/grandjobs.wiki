@@ -5,6 +5,6 @@ Started my development journal.
 Met with the team via google hangout to discuss the prospectus and to prepare for the first meeting with our sponsor. Completed part of the prospectus.
 
 ### 1/16/19 (3 Hours)
-Read and demo'd GitHub bootcamp commands. This certifies that I have completed the assigned GitHub reading / exercises. Met with sponsor for initial meeting to receive clarity on project topic.
+Read and practiced GitHub bootcamp commands. This certifies that I have completed the assigned GitHub reading / exercises. Met with sponsor for initial meeting to receive clarity on project topic.
 
 # Total: 5 hours 

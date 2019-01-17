@@ -22,6 +22,24 @@
 Here in the modern age, the systems that surround employment are becoming more and more complex; finding a job well suited to an individual’s specific set of skills has never been more difficult. Job seekers must wade through numerous websites, questionnaires, and platforms that confuse the user. These current systems are completely out of sync with the real objective of a job seeker: to maximize their employment level and wage by leveraging their unique skill-set. Current platforms like Indeed, LinkedIn, and Glassdoor do little to help guide the user to a job; it is often expected that they will be technology savvy in order to effectively use these resources. This leads to an excess of employers with open positions desperately seeking employees without the tools to locate these positions. We aim to fix this by creating an app that will focus on connecting job seekers to employers by matching applicants to positions based on their capabilities and skills. The app will help users define their skill set to fully flush out their potential as an employee and then push the candidate towards jobs that match their abilities.
 
 ### Description of Intended Features/Backlog
+* Users are able create an account registered with just there phone number (Other additional information can be added with the users choice)
+
+* User will be able to upload "skill tags" based on a series of questions asked to them by our application.
+
+* User is able to choose the range in which they would like to search for jobs
+
+* User is able to choose bus routes, and get a list of jobs that are within a specific range of those bus stops.
+
+* Employer is able to upload a job description with the skills that they are looking for
+
+* Employer can provide several ways to apply for a position
+
+* Relevant jobs are actively pushed to the user when they are found
+
+* Simple, intuitive UI that is easy for every user to navigate
+
+* AWS/Firebase for user / employer data management
+
 
 ### Anticipated Platform/Tooling
 * Database: AWS or Firebase (waiting to get approval for Firebase from sponsor, AWS as a back up)

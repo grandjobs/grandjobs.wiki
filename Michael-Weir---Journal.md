@@ -11,4 +11,4 @@ Read and practiced GitHub bootcamp commands. This certifies that I have complete
 Met with sponsor with follow-up questions and to clear up initial creation ideas for the project. Started looking into how react native is used within application creation.
 
 
-# Total: 6 hours 
+# Total: 7 hours 

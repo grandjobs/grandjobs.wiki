@@ -7,4 +7,8 @@ Met with the team via google hangout to discuss the prospectus and to prepare fo
 ### 1/16/19 (3 Hours)
 Read and practiced GitHub bootcamp commands. This certifies that I have completed the assigned GitHub reading / exercises. Met with sponsor for initial meeting to receive clarity on project topic.
 
-# Total: 5 hours 
+### 1/23/19 (1 Hour)
+Met with sponsor with follow-up questions and to clear up initial creation ideas for the project. Started looking into how react native is used within application creation.
+
+
+# Total: 6 hours 

@@ -14,6 +14,6 @@ Met with our sponsor to help loosely define some goals for the app for about an 
 Virtual meeting with the group to do some more work on the prospectus (finalize/review). I filled out my anticipation of growth section and did some starter work on the anticipated tooling/platforms section.
 
 ### 1/24/19 (0.5 hours)
-Virtual meeting with the group to do some more work on the prospectus (finalize/review). I filled out my anticipation of growth section and did some starter work on the anticipated tooling/platforms section.
+Telephone conference with sponsor to help clear up some vague points about the major criteria for the app. Flushed out some more specific functionality goals.
 
 # TOTAL HOURS: 7.5

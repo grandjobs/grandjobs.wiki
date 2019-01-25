@@ -8,3 +8,9 @@ Started Prospectus.
 ### **1/16/2019 (1.5 hours)**
 First meeting with sponsor. Went over project specifications, goal of the project, etc.
 Followed by working on prospectus.
+
+### **1/17/2019 (1 hour)**
+Virtual meeting with group. Worked on prospectus.
+
+### **1/23/19 (0.5 hours)**
+Conference call with group and sponsor.

@@ -12,5 +12,8 @@ Followed by working on prospectus.
 ### **1/17/2019 (1 hour)**
 Virtual meeting with group. Worked on prospectus.
 
+### **1/18/2019 (1 hour)**
+Went through git tutorial. It was mostly review. This certifies that I have completed the assigned github reading / exercises.
+
 ### **1/23/19 (0.5 hours)**
 Conference call with group and sponsor.

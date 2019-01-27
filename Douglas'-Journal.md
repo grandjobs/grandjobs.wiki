@@ -16,4 +16,7 @@ Virtual meeting with the group to do some more work on the prospectus (finalize/
 ### 1/24/19 (0.5 hours)
 Telephone conference with sponsor to help clear up some vague points about the major criteria for the app. Flushed out some more specific functionality goals.
 
-# TOTAL HOURS: 7.5
+### 1/26/19 (2.5 hours)
+Spent some time downloading and getting familiar with several technologies, Node.js, React Native, and Expo.
+
+# TOTAL HOURS: 10

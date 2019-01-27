@@ -8,6 +8,7 @@ We are looking to build a mobile application that allows job seekers to search f
 The main language for this application is going to be written in JavaScript, because JavaScript is the primary supported language used in the React Native framework. For the layout/feel of the application we will be using HTML and CSS and for parsing information from API calls/storing information we will be working with JSON. React Native does support dropping into native platform languages such as Swift, Objective-C, and Java for optimization but we do not anticipate using these in our application.
 
 ## Frameworks, Libraries, and API's
+Our client did not have any specific technologies in mind when describing the goal of the project for us so we have settled on several that we believe will be helpful. We will be working with JavaScript in the React Native framework to avoid the necessity of having to maintain two codebases (one for IOS and one for Android). By using React Native with the Node.js libraries we can simply write our app in JavaScript. Additionally, we will be using the Expo toolkit to help us have instant re-compilation of our app while testing and developing in conjunction with the Expo app. Expo also provides many useful libraries for things like push notifications which will be critical to the development of our app. Lastly we plan on using Google Maps APIs for establishing latitude and longitudes for various bus routes and the stops along those routes (more on this in the database section).
 
 ## Code Repository Organization
 

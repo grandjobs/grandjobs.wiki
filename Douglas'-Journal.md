@@ -19,4 +19,7 @@ Telephone conference with sponsor to help clear up some vague points about the m
 ### 1/26/19 (2.5 hours)
 Spent some time downloading and getting familiar with several technologies, Node.js, React Native, and Expo.
 
-# TOTAL HOURS: 10
+### 1/27/19 (5 hours)
+Spent lots of time working on feasibility study, researching React Native, Expo, and potential uses of Google Maps API's.
+
+# TOTAL HOURS: 15

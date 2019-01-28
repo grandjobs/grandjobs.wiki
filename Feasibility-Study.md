@@ -59,5 +59,6 @@ The Division of labor within our team is going to overlay heavily. Michael and R
 ## Work Policies
 
 ## Test Plan
+System testing will be done for all functionality/features of the application. Functionality testing will be accomplished by using the Expo toolkit to export the application onto our team’s mobile devices. This will then allow us to test functionality as well as diagnose crashing errors.
 
 ## Deliverables and Milestones

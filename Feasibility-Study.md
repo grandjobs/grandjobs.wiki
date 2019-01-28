@@ -120,7 +120,7 @@ Finalizing ideas of profile skills, suggestions to user of potential skills.
 
 **Our team expects to compile a more extensive list of Sprint 5 components as we progress through Sprints 1, 2, 3 and 4.**
 
-**Finalizing application design scheme of all screens.**
+Finalizing application design scheme of all screens.
 
 Finalizing bus route implementation.
 

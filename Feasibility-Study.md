@@ -23,4 +23,6 @@ When the consumer uploads information about the area in which they would like to
 
 ## Development
 
+Our application will be developed locally on our computers through react native. We will real-time compile and test our application for development using the Expo toolkit. This will allow us to create prototype-versions of our project to then be put onto our apple and android devices. The application will then be tested with sample data through firebase and mobile interactions. Javascript code will be developed through the help of github hosting which will be constantly tested and updated.
+
 ## Non-Trivial Requirements

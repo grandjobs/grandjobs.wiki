@@ -19,6 +19,7 @@ For our database we will be using Firebase, a schemaless database built by googl
 ## System Organization
 The first interaction with the database is with the employers uploading their job location to the application. This will be converted to latitude and longitude coordinates and sent to firebase for storage. Other information about the job will also be stored as well (skills, description, pay, etc...)
 When the consumer uploads information about the area in which they would like to work, the database will be scrapped for the appropriate job listings within their defined area. If the user defines that they have access to bus routes XYZ, then the jobs within the area of the bus routes will also be scrapped for the user. Ideally, we would only need to access one database and one API. The API updates also would not be involved on the user end. This would be a separate script that would update the database accordingly. 
+![alt text](https://github.com/grandjobs/grandjobs/blob/master/WIKI/Feasibilty.png "Logo Title Text 1")
 
 ## Development
 

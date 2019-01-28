@@ -91,7 +91,7 @@ Begin skills to employer matching algorithms.
 
 **Sprint 3**
 
-**Our team expects to compile a more extensive list of Sprint 2 components as we progress through Sprints 1 and 2.**
+**Our team expects to compile a more extensive list of Sprint 3 components as we progress through Sprints 1 and 2.**
 
 Using Firebase to upload data and retrieve data to then be used within the application.
 
@@ -103,7 +103,7 @@ Implementing location data to be used within finding jobs posted from employers.
 
 **Sprint 4**
 
-**Our team expects to compile a more extensive list of Sprint 2 components as we progress through Sprints 1, 2 and 3.**
+**Our team expects to compile a more extensive list of Sprint 4 components as we progress through Sprints 1, 2 and 3.**
 
 Full implementation of each “gather information” screen successfully uploaded to Firebase.
 
@@ -118,7 +118,7 @@ Finalizing ideas of profile skills, suggestions to user of potential skills.
 
 **Sprint 5**
 
-**Our team expects to compile a more extensive list of Sprint 2 components as we progress through Sprints 1, 2, 3 and 4.**
+**Our team expects to compile a more extensive list of Sprint 5 components as we progress through Sprints 1, 2, 3 and 4.**
 
 **Finalizing application design scheme of all screens.**
 

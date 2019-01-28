@@ -17,6 +17,8 @@ The code for this project will be hosted on the GrandJobs github organization. O
 For our database we will be using Firebase, a schemaless database built by google. Firebase stores the whole database as a schemaless JSON object which will work perfectly for the data we want to store for our app. As far as our initial design for data storage layout we will be separating the data into primarily three components: BusInfo, Users, and Employers/Jobs. The BusInfo component will store information about bus stop locations sorted by route. The Users component will store all the users and their skills, phone number, and a few other pieces of data. Finally the Employers component will hold some basic info about the employers and then info about jobs they have listed.
 
 ## System Organization
+The first interaction with the database is with the employers uploading their job location to the application. This will be converted to latitude and longitude coordinates and sent to firebase for storage. Other information about the job will also be stored as well (skills, description, pay, etc...)
+When the consumer uploads information about the area in which they would like to work, the database will be scrapped for the appropriate job listings within their defined area. If the user defines that they have access to bus routes XYZ, then the jobs within the area of the bus routes will also be scrapped for the user. Ideally, we would only need to access one database and one API. The API updates also would not be involved on the user end. This would be a separate script that would update the database accordingly. 
 
 ## Development
 

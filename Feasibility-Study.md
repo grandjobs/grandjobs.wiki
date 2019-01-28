@@ -62,3 +62,13 @@ The Division of labor within our team is going to overlay heavily. Michael and R
 System testing will be done for all functionality/features of the application. Functionality testing will be accomplished by using the Expo toolkit to export the application onto our team’s mobile devices. This will then allow us to test functionality as well as diagnose crashing errors.
 
 ## Deliverables and Milestones
+Sprint 1
+
+Research React Native and the Expo Toolkit to gain familiarity.
+
+Creation of a initial designs for login, home and both questionnaire screens/frameworks.
+
+Sponsor critiques of framework ideas/functionality.
+
+Discover what is the best way to conduct each feature of our application (APIs, etc).
+

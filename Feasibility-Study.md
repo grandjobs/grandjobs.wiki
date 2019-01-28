@@ -62,6 +62,7 @@ The Division of labor within our team is going to overlay heavily. Michael and R
 System testing will be done for all functionality/features of the application. Functionality testing will be accomplished by using the Expo toolkit to export the application onto our team’s mobile devices. This will then allow us to test functionality as well as diagnose crashing errors.
 
 ## Deliverables and Milestones
+
 **Sprint 1**
 
 Research React Native and the Expo Toolkit to gain familiarity.
@@ -71,4 +72,62 @@ Creation of a initial designs for login, home and both questionnaire screens/fra
 Sponsor critiques of framework ideas/functionality.
 
 Discover what is the best way to conduct each feature of our application (APIs, etc).
+
+**Sprint 2**
+
+**Our team expects to compile a more extensive list of Sprint 2 components as we progress through Sprint 1.**
+
+Implementation of Firebase within our application with basic data being uploaded to the database.
+
+Advancements in design/questionnaire screens.
+
+Research how to implement Google API to discover bus routes.
+
+Login screen/initial load of application finished.
+
+Creation of profiles for users/employers.
+
+Begin skills to employer matching algorithms.
+
+**Sprint 3**
+
+**Our team expects to compile a more extensive list of Sprint 2 components as we progress through Sprints 1 and 2.**
+
+Using Firebase to upload data and retrieve data to then be used within the application.
+
+Implementation of user skills to interact with employer via matching algorithm.
+
+Implementing Google API to gather basic bus data to then be uploaded to Firebase.
+
+Implementing location data to be used within finding jobs posted from employers.
+
+**Sprint 4**
+
+**Our team expects to compile a more extensive list of Sprint 2 components as we progress through Sprints 1, 2 and 3.**
+
+Full implementation of each “gather information” screen successfully uploaded to Firebase.
+
+Bus route information stored within Firebase, begin figuring out how to implement this idea within the use of our application.
+
+Using location data to tie each job posting to a location and storing this data.
+
+Implementing a location radius to be used when locating potential job postings.
+
+Finalizing ideas of profile skills, suggestions to user of potential skills.
+
+
+**Sprint 5**
+
+**Our team expects to compile a more extensive list of Sprint 2 components as we progress through Sprints 1, 2, 3 and 4.**
+
+**Finalizing application design scheme of all screens.**
+
+Finalizing bus route implementation.
+
+Implementing notifications when application is unopened but running within phone background.
+
+Finalizing all uses of Firebase. 
+
+Further testing of all functionality to debug any problems.
+
 

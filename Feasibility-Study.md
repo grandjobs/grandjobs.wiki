@@ -19,7 +19,7 @@ For our database we will be using Firebase, a schemaless database built by googl
 ## System Organization
 The first interaction with the database is with the employers uploading their job location to the application. This will be converted to latitude and longitude coordinates and sent to firebase for storage. Other information about the job will also be stored as well (skills, description, pay, etc...)
 When the consumer uploads information about the area in which they would like to work, the database will be scrapped for the appropriate job listings within their defined area. If the user defines that they have access to bus routes XYZ, then the jobs within the area of the bus routes will also be scrapped for the user. Ideally, we would only need to access one database and one API. The API updates also would not be involved on the user end. This would be a separate script that would update the database accordingly. 
-![alt text](https://github.com/grandjobs/grandjobs/blob/master/WIKI/Feasibilty.png "Logo Title Text 1")
+![alt text](https://github.com/grandjobs/grandjobs/blob/master/WIKI/Feasibilty.png "Graph")
 
 ## Development
 
@@ -37,6 +37,8 @@ Analysis of user skills and phone number, as well as employer information will b
 Our project requirement is to launch a mobile application that will obtain information from a user to allow them to view collected data within our database from employers that best suits the users skills. For this, we will create a production-level product that will be launchable on both iOS and android platforms. This will be accomplished through the use of Firebase and the React Native framework. 
 
 ## Wireframes
+![alt text](https://github.com/grandjobs/grandjobs/blob/master/WIKI/questions.png "Questions")
+Basic yes/no questions that the user can quickly answer to get a sense of what skills they are able to bring to an employer. This will be easier on the user to identify what they are good at (rather than just manually entering the skills that they think they have.)
 
 ## Division of Labor
 The Division of labor within our team is going to overlay heavily. Michael and Ryan have both previously worked within mobile development and are familiar with the database aspects of the project. Given their skillset, they are suited to manage and overlook data storage through Firebase and implement this for the project. All members are in the process of learning the react native framework which leads to overlay within the basic structure of the application. This includes all back end functionality and creating the application display. Kanoa and Douglas have an interest in data and algorithm analysis in which they can both aid the team when creating the skill attribute to employer posting interactions. All members will assist in design and overall application functionality.

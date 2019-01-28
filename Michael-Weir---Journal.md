@@ -14,4 +14,4 @@ Met with sponsor with follow-up questions and to clear up initial creation ideas
 
 Spent a lot of time working on the feasibility study and creating the ZenHub sprint 1 issues.
 
-# Total: 7 hours 
+# Total: 11 hours 

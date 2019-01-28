@@ -34,7 +34,7 @@ We will be using Google Maps APIs for establishing latitude and longitudes for v
 Analysis of user skills and phone number, as well as employer information will be implemented using JavaScript. This information will allow employer postings to be properly matched with the skills provided by a user/job seeker. This information will also be displayed within job postings by an employer, as well as a profile for each user. Firebase makes collecting and retrieving this data simple with easy interactions to sort and pull each type of data.
 
 ## Mobile Application 
-Our project requirement is to launch a mobile application that will obtain information from a user to allow them to view collected data within our database from employers that best suits the users skills. For this, we will create a production-level product that will be launchable on both iOS and android platforms. This will be accomplished through the use of Firebase and the React Native environment. 
+Our project requirement is to launch a mobile application that will obtain information from a user to allow them to view collected data within our database from employers that best suits the users skills. For this, we will create a production-level product that will be launchable on both iOS and android platforms. This will be accomplished through the use of Firebase and the React Native framework. 
 
 ## Wireframes
 

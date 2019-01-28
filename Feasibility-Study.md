@@ -38,7 +38,12 @@ Our project requirement is to launch a mobile application that will obtain infor
 
 ## Wireframes
 ![alt text](https://github.com/grandjobs/grandjobs/blob/master/WIKI/questions.png "Questions")
+
 Basic yes/no questions that the user can quickly answer to get a sense of what skills they are able to bring to an employer. This will be easier on the user to identify what they are good at (rather than just manually entering the skills that they think they have.)
+
+![alt text](https://github.com/grandjobs/grandjobs/blob/master/WIKI/range.png "Questions")
+
+The user should be able to clearly see what a job description would be, along with the skills that make them qualified for that position. Contact information should also be right at the users fingertips. An ability to see where the employers location lies on the map would also be ideal.
 
 ## Division of Labor
 The Division of labor within our team is going to overlay heavily. Michael and Ryan have both previously worked within mobile development and are familiar with the database aspects of the project. Given their skillset, they are suited to manage and overlook data storage through Firebase and implement this for the project. All members are in the process of learning the react native framework which leads to overlay within the basic structure of the application. This includes all back end functionality and creating the application display. Kanoa and Douglas have an interest in data and algorithm analysis in which they can both aid the team when creating the skill attribute to employer posting interactions. All members will assist in design and overall application functionality.

@@ -27,11 +27,11 @@ Our application will be developed locally on our computers through react native.
 
 ## Non-Trivial Requirements
 
-##Bus Route Data
+## Bus Route Data
 We will be using Google Maps APIs for establishing latitude and longitudes for various bus routes and the stops along those routes. This data will then be kept within Firebase. Essentially, we will create maps directions request from one end of the line to the other and transfer each stop in the resulting json response to an attribute of the bus route object in our database. This data will then be used to show a user the bus routes necessary to commute to a job posting.
 
-##Text Analysis
+## Text Analysis
 Analysis of user skills and phone number; as well as employer information will be implemented using JavaScript. This information will allow employer postings to be properly matched with the skills provided by a user/job seeker. This information will also be displayed within job postings by an employer, as well as a profile for each user. Firebase makes collecting and retrieving this data simple with easy interactions to sort and pull each type of data.
 
-##Mobile Application 
+## Mobile Application 
 Our project requirement is to launch a mobile application that will obtain information from a user to allow them to view collected data within our database from employers that best suits the users skills. For this, we will create a production-level product that will be launchable on both iOS and android platforms. This will be accomplished through the use of Firebase and the React Native environment. 

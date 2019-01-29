@@ -17,3 +17,9 @@ Went through git tutorial. It was mostly review. This certifies that I have comp
 
 ### **1/23/19 (0.5 hours)**
 Conference call with group and sponsor.
+
+### **1/27/19 (1 hour)**
+Worked on Feasibility study.
+
+### **1/28/19 (1 hour)**
+Installed stuff to be able to develop and run apps. Successfully loaded and edited a sample app on my phone.

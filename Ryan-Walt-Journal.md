@@ -10,6 +10,6 @@ First meeting with the sponsor. Talked about the overall image/goal for the proj
 ### 01/17/2019 (.75 Hours)
 Another online meeting with the team to work on the prospectus.
 
-### 01/27/2018 (5 Hours)
-Worked a bunch on the feasibility doc.
-# Total: 7.25 Hours
+### 01/27/2018 (6 Hours)
+Worked a bunch on the feasibility doc. Also played around with expo stuff.
+# Total: 8.25 Hours

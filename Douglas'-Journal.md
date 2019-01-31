@@ -25,4 +25,7 @@ Spent lots of time working on feasibility study, researching React Native, Expo,
 ### 1/30/19 (5.5 hours)
 Did quite a bit of project setup work today. Various tasks completed include: additional research into React Native and expo (more so the former), created a bare-bones app framework to start coding in and pushed it to GitHub, initialized our Firebase DB and did research into organizational structure for DB implementation in a React Native app, lastly started getting familiar with using Expo as a tool for development and testing. Long day....whew.
 
-# TOTAL HOURS: 20.5
+### 1/31/19 (1.5 hours)
+Spent about an hour researching various aspects of React Native, then a half hour starting up a JS file to populate our DB with placeholder data.
+
+# TOTAL HOURS: 22

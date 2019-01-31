@@ -12,4 +12,8 @@ Another online meeting with the team to work on the prospectus.
 
 ### 01/27/2018 (6 Hours)
 Worked a bunch on the feasibility doc. Also played around with expo stuff.
-# Total: 8.25 Hours
+
+### 01/30/2018 (4 Hours)
+Getting familiar with react and expo. Made a basic start page for the employers / job seekers.
+
+# Total: 12.25 Hours

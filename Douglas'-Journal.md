@@ -22,4 +22,7 @@ Spent some time downloading and getting familiar with several technologies, Node
 ### 1/27/19 (5 hours)
 Spent lots of time working on feasibility study, researching React Native, Expo, and potential uses of Google Maps API's.
 
-# TOTAL HOURS: 15
+### 1/30/19 (5.5 hours)
+Did quite a bit of project setup work today. Various tasks completed include: additional research into React Native and expo (more so the former), created a bare-bones app framework to start coding in and pushed it to GitHub, initialized our Firebase DB and did research into organizational structure for DB implementation in a React Native app, lastly started getting familiar with using Expo as a tool for development and testing. Long day....whew.
+
+# TOTAL HOURS: 20.5

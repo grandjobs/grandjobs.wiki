@@ -16,4 +16,10 @@ Worked a bunch on the feasibility doc. Also played around with expo stuff.
 ### 01/30/2018 (4 Hours)
 Getting familiar with react and expo. Made a basic start page for the employers / job seekers.
 
-# Total: 12.25 Hours
+### 01/31/2018 (2 Hours)
+Worked on getting scenes to change throughout react. (Not working the way that I expected...)
+
+### 02/01/2018 (1 Hour)
+Completed work on the presentation for the feasibility.
+
+# Total: 15.25 Hours

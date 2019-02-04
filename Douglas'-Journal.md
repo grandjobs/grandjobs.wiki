@@ -31,7 +31,7 @@ Spent about an hour researching various aspects of React Native, then a half hou
 ### 2/1/19 (2.0 hours)
 Did more work on the data generation file. Started integrating data from randomuser.me. Did research on data manipulation within Firebase.
 
-###2/3/19 (3.5 hours)
+### 2/3/19 (3.5 hours)
 Spent about an hour and half trying to get a working Google API key (what a pain) then spent another two hours playing with Google API calls trying to extract bus route information.
 
 # TOTAL HOURS: 27.5

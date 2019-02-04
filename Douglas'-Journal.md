@@ -28,4 +28,7 @@ Did quite a bit of project setup work today. Various tasks completed include: ad
 ### 1/31/19 (1.5 hours)
 Spent about an hour researching various aspects of React Native, then a half hour starting up a JS file to populate our DB with placeholder data.
 
-# TOTAL HOURS: 22
+### 2/1/19 (2.0 hours)
+Did more work on the data generation file. Started integrating data from randomuser.me. Did research on data manipulation within Firebase.
+
+# TOTAL HOURS: 24

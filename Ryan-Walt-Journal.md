@@ -22,4 +22,7 @@ Worked on getting scenes to change throughout react. (Not working the way that I
 ### 02/01/2018 (1 Hour)
 Completed work on the presentation for the feasibility.
 
-# Total: 15.25 Hours
+### 02/03/2018 (4 Hours)
+Finally got the transitions for the pages to work in react. Now working on the User account setup. 
+
+# Total: 19.25 Hours

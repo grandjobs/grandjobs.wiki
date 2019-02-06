@@ -34,4 +34,7 @@ Did more work on the data generation file. Started integrating data from randomu
 ### 2/3/19 (3.5 hours)
 Spent about an hour and half trying to get a working Google API key (what a pain) then spent another two hours playing with Google API calls trying to extract bus route information.
 
+### 2/6/19 (2 hours)
+Met with team and discussed our application and assigned areas of focus to each member. Discussed potential issues and new ideas that can potentially be implemented.
+
 # TOTAL HOURS: 27.5

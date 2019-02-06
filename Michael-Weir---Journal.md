@@ -18,4 +18,12 @@ Spent a lot of time working on the feasibility study and creating the ZenHub spr
 
 Installed all needed software to begin development, pulled and started looking over code added from team members. Began looking into how to create a basic page design.
 
-# Total: 14 hours 
+## 2/5/19 (1 Hour)
+
+Helped edit document to create a topic list for team meeting on 2/6/19. Also looked into what things I wanted to talk about and brainstorm ideas for the development of our application.
+
+## 2/6/19 (2 Hours)
+
+Met with team and discussed our application and assigned areas of focus to each member. Discussed potential issues and new ideas that can potentially be implemented.
+
+# Total: 17 hours 

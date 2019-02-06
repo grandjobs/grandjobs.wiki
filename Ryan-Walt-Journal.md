@@ -25,4 +25,10 @@ Completed work on the presentation for the feasibility.
 ### 02/03/2018 (4 Hours)
 Finally got the transitions for the pages to work in react. Now working on the User account setup. 
 
+### 02/04/2018 (1.5 Hours)
+Attempted some changes with the application section. Also added a background to the login screen.
+
+### 02/03/2018 (3.5 Hours)
+Did a bunch of work with the login screen. Made some big UI changes, and finished a rough sketch of the applications login screen.
+
 # Total: 19.25 Hours

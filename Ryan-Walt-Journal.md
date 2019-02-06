@@ -31,4 +31,4 @@ Attempted some changes with the application section. Also added a background to 
 ### 02/03/2018 (3.5 Hours)
 Did a bunch of work with the login screen. Made some big UI changes, and finished a rough sketch of the applications login screen.
 
-# Total: 19.25 Hours
+# Total: 24.25 Hours

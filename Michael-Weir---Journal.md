@@ -22,8 +22,8 @@ Installed all needed software to begin development, pulled and started looking o
 
 Helped edit document to create a topic list for team meeting on 2/6/19. Also looked into what things I wanted to talk about and brainstorm ideas for the development of our application.
 
-### 2/6/19 (2 Hours)
+### 2/6/19 (2.5 Hours)
 
 Met with team and discussed our application and assigned areas of focus to each member. Discussed potential issues and new ideas that can potentially be implemented.
 
-# Total: 17 hours 
+# Total: 17.5 hours 

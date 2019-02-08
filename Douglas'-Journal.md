@@ -37,4 +37,7 @@ Spent about an hour and half trying to get a working Google API key (what a pain
 ### 2/6/19 (2 hours)
 Met with team and discussed our application and assigned areas of focus to each member. Discussed potential issues and new ideas that can potentially be implemented.
 
-# TOTAL HOURS: 27.5
+### 2/8/19 (5 hours)
+Spent many hours digging through GTFS (General Transit Feed Services) and ridetherapid.org/infoPoint webpages to implement fetch calls to pull bus stop data into our database. Did it though....finally. Currently only pulls information for the 50 for proof of concept but is easily expandable to do all routes by changing a few loop variables. I'm exhausted though so it can wait for another day. Cheers.
+
+# TOTAL HOURS: 32.5

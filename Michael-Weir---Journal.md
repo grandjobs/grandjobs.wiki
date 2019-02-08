@@ -26,4 +26,8 @@ Helped edit document to create a topic list for team meeting on 2/6/19. Also loo
 
 Met with team and discussed our application and assigned areas of focus to each member. Discussed potential issues and new ideas that can potentially be implemented.
 
-# Total: 17.5 hours 
+### 2/8/19 (3 Hours)
+
+Spent time creating screens and matching application design for screens: creating an employer account and employer homepage.
+
+# Total: 20.5 hours 

@@ -30,4 +30,7 @@ Extra familiarization with React Native. Found out that my Internet crashes when
 ### **2/6/19 (3 hours)**
 Met with group to discuss major problems and changes with our app. I researched stuff on how we could implement sign-ins and found data on The Rapid for our app.
 
-# **Total: 12 hours**
+### **2/9/19 (2 hours)**
+I finished up the Introduction, Intended Progress, and Progress Reflection parts that Doug started on Sprint Report 1.
+
+# **Total: 14 hours**

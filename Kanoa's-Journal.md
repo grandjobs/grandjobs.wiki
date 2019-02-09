@@ -22,4 +22,12 @@ Conference call with group and sponsor.
 Worked on Feasibility study.
 
 ### **1/28/19 (1 hour)**
-Installed stuff to be able to develop and run apps. Successfully loaded and edited a sample app on my phone.
+Installed stuff to be able to develop and run apps. Successfully loaded and edited a sample app on my phone using Expo.
+
+### **2/1/19 (2 hours)**
+Extra familiarization with React Native. Found out that my Internet crashes when using tunnel mode on Expo if I'm downloading other things as LAN doesn't seem to work with my phone.
+
+### **2/6/19 (3 hours)**
+Met with group to discuss major problems and changes with our app. I researched stuff on how we could implement sign-ins and found data on The Rapid for our app.
+
+# **Total: 12 hours**

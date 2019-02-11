@@ -49,4 +49,29 @@ Due to an unforeseeable, veritable ‘snowpacalypse’ that dominated the majori
 After extensive research into Google Maps, Places, and Directions API’s it became clear that extrapolating the bus route data in this way would not be achievable. Thankfully via some Google Directions API documentation pages we were directed to the GTFS web pages which will serve our purpose much better. I also believe that the hours spent researching and tinkering with Google API’s will not have been in vain. I think that we should be able to make use of our API keys and gained knowledge to help solve some other location based problems/goals for our app.
 
 
+## Problems Encountered
+### Misunderstanding of Scrum Methodology
+One of the biggest ‘problems’ for our team was effectively using the Scrum methodology. None of us had done Sprints before so we weren’t quite sure how to prepare/handle Sprint 1. Combine this with some vagueness from our sponsor and it resulted in a somewhat lackluster and meaningless backlog with a burndown chart that didn’t really convey any information about our progress. We have since done some research and have a better understanding of the agile process and are better prepared for Sprint 2.
+
+### Font Family Issues between Android/IOS:
+One of the issues that was discovered through react native was that there are different native fonts for each OS. This lead to an idea of importing a custom font for the application, allowing for the same font across each platform. Unfortunately, importing a font was more difficult than anticipated. Two different font import methods were attempted through Expo and React Native, but there was no luck with both. We decided to put this aside as it is not an issue that needs to be solved right away.
+
+## Projected Progress
+### Skills Screens
+We plan to create a drop down list with some broad skills for now. We will add more skills later when we find a suitable list of skills for our app.
+
+### Sponsor Critiques of Framework/Functionality
+We are going to meet with the sponsor and schedule another meeting. We will ask the question we were previously going to ask. The delay in the meeting with our sponsor should not affect the development of the app.
+
+### GTFS Data:
+We plan to have all of the stops for every route in our database. We will also find out how we can use that data in our app.
+
+### Employer Data
+We plan on being able to input data into our employer creation screen and upload it into our database. We will also begin to look into pulling this datafrom firebase.
+
+## Update of Burndown Chart
+### Summary
+Below (Figure 1) is a screen capture of our burndown chart. When first creating the milestone for Sprint 1, there was confusion as to what issues we should create since we were at the beginning stage of the application. We then discussed this issue during a team meeting and this issue will be resolved for sprint 2. For our issues, we used the in-progress, backlog and closed tabs. 
+
+When it came to closing ideas, we focused more on the final completion of the sprint rather than continuously updating our zenHub which then led to most issues being closed on the same date. This was also addressed and will be fixed in the second sprint.
 

@@ -81,24 +81,24 @@ _Figure 1: Sprint 1 Burndown Chart_
 
 ### Issues moved to Sprint 2
 
-⋅⋅* Create initial login screen
+- Create initial login screen
 
 ### Issues created for Sprint 2
 
-⋅⋅* Create tabs for employer homepage
+- Create tabs for employer homepage
 
-⋅⋅* Create screen template for employer job postings
+- Create screen template for employer job postings
 
-⋅⋅* Gather a list of skills (200ish) to help users define where they are skilled.
+- Gather a list of skills (200ish) to help users define where they are skilled.
 
-Pass information from the (employee) login screen to the database (Add employer to Firebase Function)
+- Pass information from the (employee) login screen to the database (Add employer to Firebase Function)
 
-Create travel preferences page(s).
+- Create travel preferences page(s).
 
-Add User to Firebase Function
+- Add User to Firebase Function
 
-Expand current bus route retrieval file to cover all routes
+- Expand current bus route retrieval file to cover all routes
 
-Research Password Storing Techniques
+- Research Password Storing Techniques
 
-Spend time creating some “somewhat meaningful” sample users
+- Spend time creating some “somewhat meaningful” sample users

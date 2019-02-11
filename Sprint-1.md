@@ -102,3 +102,8 @@ _Figure 1: Sprint 1 Burndown Chart_
 - Research Password Storing Techniques
 
 - Spend time creating some “somewhat meaningful” sample users
+
+## Conclusion
+We are happy with our overall progress for Sprint 1. We are becoming more comfortable with working with react native, something we are all new to using. We demonstrated our concepts and basic templates on both iOS and android devices which makes us much more comfortable with the continuation of the project. Overall, one of the main things that we want to improve on was the outline of our sprints. We have decided on what direction each member should begin with which should fix this issue and boost our productivity for the upcoming sprints. After planning weekly meetings within our team, we were able to get a better feel of how our goals for each sprint should look.
+
+The main objective for Sprint 2 is to begin to integrate our application with firebase and begin uploading and pulling data for both our employer and job seeker information. Along with this, we plan on progressing further with our screen outlines and begin creation of further screens for creating jobs. Lastly, we want to progress further with our bus route implementation and basic proof of concept for the skill-to-job algorithms.

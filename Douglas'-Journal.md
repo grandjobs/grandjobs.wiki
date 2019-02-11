@@ -40,4 +40,7 @@ Met with team and discussed our application and assigned areas of focus to each 
 ### 2/8/19 (5 hours)
 Spent many hours digging through GTFS (General Transit Feed Services) and ridetherapid.org/infoPoint webpages to implement fetch calls to pull bus stop data into our database. Did it though....finally. Currently only pulls information for the 50 for proof of concept but is easily expandable to do all routes by changing a few loop variables. I'm exhausted though so it can wait for another day. Cheers.
 
-# TOTAL HOURS: 32.5
+### 2/9/19 (1 hour)
+Got the Sprint 1 report document started up with Kanoa. Got some headers laid out and tried to write as much as I could in an hour before work.
+
+# TOTAL HOURS: 33.5

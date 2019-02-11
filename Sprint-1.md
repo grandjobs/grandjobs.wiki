@@ -67,7 +67,7 @@ We are going to meet with the sponsor and schedule another meeting. We will ask 
 We plan to have all of the stops for every route in our database. We will also find out how we can use that data in our app.
 
 ### Employer Data
-We plan on being able to input data into our employer creation screen and upload it into our database. We will also begin to look into pulling this datafrom firebase.
+We plan on being able to input data into our employer creation screen and upload it into our database. We will also begin to look into pulling this data from firebase.
 
 ## Update of Burndown Chart
 ### Summary

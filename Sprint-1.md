@@ -78,3 +78,27 @@ When it came to closing ideas, we focused more on the final completion of the sp
 ![alt text](https://github.com/grandjobs/grandjobs/blob/master/WIKI/Burn1.PNG "Burn")
 _Figure 1: Sprint 1 Burndown Chart_
 
+
+### Issues moved to Sprint 2
+
+⋅⋅* Create initial login screen
+
+### Issues created for Sprint 2
+
+⋅⋅* Create tabs for employer homepage
+
+⋅⋅* Create screen template for employer job postings
+
+⋅⋅* Gather a list of skills (200ish) to help users define where they are skilled.
+
+Pass information from the (employee) login screen to the database (Add employer to Firebase Function)
+
+Create travel preferences page(s).
+
+Add User to Firebase Function
+
+Expand current bus route retrieval file to cover all routes
+
+Research Password Storing Techniques
+
+Spend time creating some “somewhat meaningful” sample users

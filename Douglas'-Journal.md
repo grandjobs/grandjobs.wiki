@@ -43,4 +43,7 @@ Spent many hours digging through GTFS (General Transit Feed Services) and rideth
 ### 2/9/19 (1 hour)
 Got the Sprint 1 report document started up with Kanoa. Got some headers laid out and tried to write as much as I could in an hour before work.
 
-# TOTAL HOURS: 33.5
+### 2/10/19 (3 hours)
+Worked extensively on Sprint 1 report and Sprint 2 backlog.
+
+# TOTAL HOURS: 36.5

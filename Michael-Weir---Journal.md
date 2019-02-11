@@ -30,4 +30,8 @@ Met with team and discussed our application and assigned areas of focus to each 
 
 Spent time creating screens and matching application design for screens: creating an employer account and employer homepage.
 
-# Total: 20.5 hours 
+### 2/10/19 (5 Hours)
+
+Finished up employer-side screen progress for sprint 1. Helped in the completion of the sprint report and added new issues to zenHub for sprint 2.
+
+# Total: 25.5 hours 

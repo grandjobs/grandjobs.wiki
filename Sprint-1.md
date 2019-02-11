@@ -76,3 +76,5 @@ Below (Figure 1) is a screen capture of our burndown chart. When first creating 
 When it came to closing ideas, we focused more on the final completion of the sprint rather than continuously updating our zenHub which then led to most issues being closed on the same date. This was also addressed and will be fixed in the second sprint.
 
 ![alt text](https://github.com/grandjobs/grandjobs/blob/master/WIKI/Burn1.PNG "Burn")
+_Figure 1: Sprint 1 Burndown Chart_
+

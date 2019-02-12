@@ -28,7 +28,19 @@ Finally got the transitions for the pages to work in react. Now working on the U
 ### 02/04/2018 (1.5 Hours)
 Attempted some changes with the application section. Also added a background to the login screen.
 
-### 02/03/2018 (3.5 Hours)
+### 02/05/2018 (3.5 Hours)
 Did a bunch of work with the login screen. Made some big UI changes, and finished a rough sketch of the applications login screen.
 
-# Total: 24.25 Hours
+### 02/06/2018 (2.5 Hours)
+Team meeting to talk about many different parts of the project. Went over a rough story board of the application, meeting times for the future, sponsor meetings, DB requirements, and more.
+
+### 02/07/2018 (1.0 Hours)
+Worked on the basics of the "skills" page for the user.
+
+### 02/10/2018 (1.5 Hours)
+Finished working on the sprint 1 repo for the wiki.
+
+### 02/12/2018 (2.5 Hours)
+More changes to the skills page. Basically just trying to work on a UI that makes sense for the user.
+
+# Total: 31.75 Hours

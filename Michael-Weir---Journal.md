@@ -34,4 +34,14 @@ Spent time creating screens and matching application design for screens: creatin
 
 Finished up employer-side screen progress for sprint 1. Helped in the completion of the sprint report and added new issues to zenHub for sprint 2.
 
-# Total: 25.5 hours 
+### 2/12/19 (1.5 Hours)
+
+Met with our sponsor and discussed what the application end goal should look like as well as show our progress. Short group meeting after this to discuss what we talked about in the meeting and what the next step is.
+
+### 2/13/19 (3 hours)
+
+Met with the group for our weekly meeting to discuss what is next to do and discuss implementation ideas. Ran into a problem with git-master and began diagnosing this problem.
+
+
+
+# Total: 30 hours 

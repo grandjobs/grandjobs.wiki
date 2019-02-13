@@ -33,4 +33,7 @@ Met with group to discuss major problems and changes with our app. I researched 
 ### **2/9/19 (2 hours)**
 I finished up the Introduction, Intended Progress, and Progress Reflection parts that Doug started on Sprint Report 1.
 
-# **Total: 14 hours**
+### **2/10/19 (2 hours)**
+Worked on more stuff for Sprint 1 report.
+
+# **Total: 16 hours**

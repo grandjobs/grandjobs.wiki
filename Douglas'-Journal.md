@@ -49,4 +49,9 @@ Worked extensively on Sprint 1 report and Sprint 2 backlog.
 ### 2/12/19 (1.5 hours)
 Met with sponsor for an hour to talk about current status and get a bigger picture of project goals (SUPER PRODUCTIVE MEETING :) Then had a mini team meeting afterword to talk next steps and discuss some issues with a forced merge.
 
+### 2/13/19 (1.5 for now)
+//bus expansion (still need error check)
+//mini password checking research
+//ran into issues checking out master with the intent of creating a scene for login testing
+
 # TOTAL HOURS: 38

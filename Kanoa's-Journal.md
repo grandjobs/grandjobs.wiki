@@ -36,4 +36,7 @@ I finished up the Introduction, Intended Progress, and Progress Reflection parts
 ### **2/10/19 (2 hours)**
 Worked on more stuff for Sprint 1 report.
 
-# **Total: 16 hours**
+### **2/13/19 (2 hours)**
+Looked through example code to learn more about how to create the app. Started a home screen.
+
+# **Total: 18 hours**

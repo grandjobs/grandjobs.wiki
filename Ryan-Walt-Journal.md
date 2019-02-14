@@ -40,7 +40,14 @@ Worked on the basics of the "skills" page for the user.
 ### 02/10/2018 (1.5 Hours)
 Finished working on the sprint 1 repo for the wiki.
 
-### 02/12/2018 (2.5 Hours)
+### 02/11/2018 (2.5 Hours)
 More changes to the skills page. Basically just trying to work on a UI that makes sense for the user.
 
-# Total: 31.75 Hours
+### 02/12/2018 (2.5 Hours)
+Meeting with sponsor. Also talked with the team after the meeting about some new expectations we have for the application.
+
+### 02/13/2018 (2.0 Hours)
+Team meeting to talk about new plans for the project. Also did some major fixes to our git repo.
+
+
+# Total: 36.25 Hours

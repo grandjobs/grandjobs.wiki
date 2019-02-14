@@ -49,5 +49,7 @@ Meeting with sponsor. Also talked with the team after the meeting about some new
 ### 02/13/2018 (2.0 Hours)
 Team meeting to talk about new plans for the project. Also did some major fixes to our git repo.
 
+### 02/14/2018 (3.0 Hours)
+Finally got fonts to import across IOS and Android. Also changed the design of the skills page to be easier for the user to select their skills.
 
-# Total: 36.25 Hours
+# Total: 39.25 Hours

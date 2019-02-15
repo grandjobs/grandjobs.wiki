@@ -38,10 +38,12 @@ Finished up employer-side screen progress for sprint 1. Helped in the completion
 
 Met with our sponsor and discussed what the application end goal should look like as well as show our progress. Short group meeting after this to discuss what we talked about in the meeting and what the next step is.
 
-### 2/13/19 (3 hours)
+### 2/13/19 (4 Hours)
 
-Met with the group for our weekly meeting to discuss what is next to do and discuss implementation ideas. Ran into a problem with git-master and began diagnosing this problem.
+Met with the group for our weekly meeting to discuss what is next to do and discuss implementation ideas. Ran into a problem with git-master and began diagnosing this problem. Also began thought process/research on creating the UI.
 
+### 2/14/19 (2 Hours)
 
+Conducted research on how to create a UI and implement tabs within an application.
 
-# Total: 30 hours 
+# Total: 33 Hours 

@@ -49,7 +49,10 @@ Worked extensively on Sprint 1 report and Sprint 2 backlog.
 ### 2/12/19 (1.5 hours)
 Met with sponsor for an hour to talk about current status and get a bigger picture of project goals (SUPER PRODUCTIVE MEETING :) Then had a mini team meeting afterword to talk next steps and discuss some issues with a forced merge.
 
-### 2/13/19 (3.5 for now)
+### 2/13/19 (3.5 hours)
 Modified dataGen.js to populate all bus routes into Firebase; next steps before merging firebase-setup include implementing error checking throughout the file and adding comments/cleaning up irrelevant portions of code. Did some research into passwords and such which evolved into research into authentication as a whole through Firebase. Next steps include further research into users/authentication via Firebase. Ran into issues checking out master with the intent of creating a scene for login testing however these issues were addressed during the course of our 2 hour team meeeting. Team should have a better more unified idea of how to merge/branch. GO TEAM.
 
-# TOTAL HOURS: 40
+### 2/16/19 (1.5 hours)
+Spent time changing dataGen.js from spaghetti code into something readable. This involved abstracting most of the fetch calls into their own functions which returned a promise and then using those returned promises in another function. Also changed the file name to busGen.js to more accurately reflect the work actually being done.
+
+# TOTAL HOURS: 41.5

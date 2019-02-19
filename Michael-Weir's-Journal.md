@@ -46,4 +46,13 @@ Met with the group for our weekly meeting to discuss what is next to do and disc
 
 Conducted research on how to create a UI and implement tabs within an application.
 
-# Total: 33 Hours 
+### 2/17/19 (2 Hours)
+
+Spent time trying to create tabs for employer pages, was unsuccessful to fully complete it.
+
+### 2/18/19 (5 Hours)
+
+Scrapped the idea for tabs for now, implemented horizontal scroll view for employer homepage. Also created a "new listing page." Also looked into my problem with text alignment and researched new ideas for page setups.
+
+
+# Total: 40 Hours 

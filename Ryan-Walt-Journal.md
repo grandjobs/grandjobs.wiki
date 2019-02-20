@@ -55,4 +55,7 @@ Finally got fonts to import across IOS and Android. Also changed the design of t
 ### 02/17/2018 (2.0 Hours)
 Worked on spawning in elements within a loop for react. This will come in to play when we receive the data set from our sponsor for skills and such. Also fixed some formatting issues I had in the past.
 
-# Total: 41.25 Hours
+### 02/18/2018 (2.5 Hours)
+Finally figured out how to get a list of elements to change their state after the application loads. Also added logic for the user interaction with the skill/cert labels.
+
+# Total: 43.75 Hours

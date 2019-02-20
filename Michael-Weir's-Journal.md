@@ -58,5 +58,8 @@ Scrapped the idea for tabs for now, implemented horizontal scroll view for emplo
 
 Debugged issues with creating new text inputs. Fixed page alignment issues for iOS and horizontal scrollviews. Added to create listing screen for employers and began research for adding vertical scrollview for employer homepage screen.
 
+### 2/20/19 (3 Hours)
 
-# Total: 45 Hours 
+Basic fixes for iOS visuals that are not directly compatible for android. Met with team to discuss weekly ideas and further talk about each of our implementations.
+
+# Total: 48 Hours 

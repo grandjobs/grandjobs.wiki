@@ -52,4 +52,7 @@ Team meeting to talk about new plans for the project. Also did some major fixes 
 ### 02/14/2018 (3.0 Hours)
 Finally got fonts to import across IOS and Android. Also changed the design of the skills page to be easier for the user to select their skills.
 
-# Total: 39.25 Hours
+### 02/17/2018 (2.0 Hours)
+Worked on spawning in elements within a loop for react. This will come in to play when we receive the data set from our sponsor for skills and such. Also fixed some formatting issues I had in the past.
+
+# Total: 41.25 Hours

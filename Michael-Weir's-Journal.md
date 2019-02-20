@@ -54,5 +54,9 @@ Spent time trying to create tabs for employer pages, was unsuccessful to fully c
 
 Scrapped the idea for tabs for now, implemented horizontal scroll view for employer homepage. Also created a "new listing page." Also looked into my problem with text alignment and researched new ideas for page setups.
 
+### 2/19/19 (5 Hours)
 
-# Total: 40 Hours 
+Debugged issues with creating new text inputs. Fixed page alignment issues for iOS and horizontal scrollviews. Added to create listing screen for employers and began research for adding vertical scrollview for employer homepage screen.
+
+
+# Total: 45 Hours 

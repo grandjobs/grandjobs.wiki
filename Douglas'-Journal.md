@@ -58,4 +58,8 @@ Spent time changing dataGen.js from spaghetti code into something readable. This
 ### 2/18/19 (5.5 hours)
 Really dove down into the authentication issue today. The idea was to first add users to Firebase(hence the 'add user to Firebase function' issue) but after some rudimentary research into users in Firebase it became apparent that adding an user would be integrally woven into the authentication process. Spent extensive time researching the phone authentication functionality of Firebase before realizing that it was not doable through React Native. Firebase offers drop in solutions for Android, IOS, and web so it seemed to me that the web solution being Javascript would be easily implemented in React Native. This is not the case as the Web solution requires a recaptcha supporting element which does not work in mobile development. The react-native-firebase module gives a workaround to this but the module unfortunately is not supported in Expo. After hours of reading I found that it was in the process of being added to Expo but in-process is the same as 'not available right now' so I needed to find another solution. I have found and begin to implement a workaround posted at https://stackoverflow.com/questions/51218315/does-expo-support-firebase-phone-auth/52350212#52350212.
 
-# TOTAL HOURS: 47
+### 2/20/19 (2.5 hours)
+//team meeting
+//finished proof of concept for phone login
+
+# TOTAL HOURS: 49.5

@@ -42,4 +42,7 @@ Looked through example code to learn more about how to create the app. Started a
 ### **2/19/19 (8 hours)**
 Created a homepage for job seekers. This page has an activity feed that currently contains three cards with made up job descriptions that I manually entered along with an image for the company's logo. It still needs to be integrated into the main app and be able to select jobs that may interest the job seeker.
 
-# **Total: 26 hours**
+### **2/20/19 (2 hours)**
+Created a branch and successfully put the homepage and component I created into the branch.
+
+# **Total: 28 hours**

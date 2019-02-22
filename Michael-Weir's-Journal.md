@@ -62,4 +62,8 @@ Debugged issues with creating new text inputs. Fixed page alignment issues for i
 
 Basic fixes for iOS visuals that are not directly compatible for android. Met with team to discuss weekly ideas and further talk about each of our implementations.
 
-# Total: 48 Hours 
+### 2/22/19 (1 Hour)
+
+Started working on creating an react native drawer structure for employer homepage.
+
+# Total: 49 Hours 

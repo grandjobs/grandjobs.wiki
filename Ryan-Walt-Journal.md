@@ -58,4 +58,10 @@ Worked on spawning in elements within a loop for react. This will come in to pla
 ### 02/18/2018 (2.5 Hours)
 Finally figured out how to get a list of elements to change their state after the application loads. Also added logic for the user interaction with the skill/cert labels.
 
-# Total: 43.75 Hours
+02/20/2018 (1.5 Hours)
+Weekly team meeting. Discussed the layout of how the user transport should be designed. Also discussed potential layouts for the user/employee job boards. 
+
+### 02/22/2018 (3 Hours)
+Now keeping track of the active tasks/certs that the user defines. Also implemented google maps to the application so the user can select their desired area. (This part has not been implemented yet.)
+
+# Total: 48.25 Hours

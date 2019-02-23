@@ -64,6 +64,10 @@ Basic fixes for iOS visuals that are not directly compatible for android. Met wi
 
 ### 2/22/19 (1 Hour)
 
-Started working on creating an react native drawer structure for employer homepage.
+Started working on creating a react native drawer structure for employer homepage.
 
-# Total: 49 Hours 
+### 2/23/19 (2 Hours)
+
+Worked more on creating the drawer structure for the employer homepage. Was unable to get it to display properly, but all code is implemented. Going to look into how to properly call my showDrawer method soon.
+
+# Total: 51 Hours 

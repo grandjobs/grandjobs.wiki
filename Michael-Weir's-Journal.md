@@ -70,4 +70,8 @@ Started working on creating a react native drawer structure for employer homepag
 
 Worked more on creating the drawer structure for the employer homepage. Was unable to get it to display properly, but all code is implemented. Going to look into how to properly call my showDrawer method soon.
 
-# Total: 51 Hours 
+### 2/25/19 (2 Hours)
+
+Worked on the sprint presentation and met with the group to finish up the presentation.
+
+# Total: 53 Hours 

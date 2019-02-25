@@ -64,7 +64,7 @@ Weekly team meeting. Discussed the layout of how the user transport should be de
 ### 02/22/2018 (3 Hours)
 Now keeping track of the active tasks/certs that the user defines. Also implemented google maps to the application so the user can select their desired area. (This part has not been implemented yet.)
 
-### 02/22/2018 (1.5 Hours)
-Worked on adding markers to the google maps page. The user is now able to put a pin down of their "home" location. There is a small bug with this within the screen refreshing...
+### 02/22/2018 (3.5 Hours)
+Worked on adding markers to the google maps page. The user is now able to put a pin down of their "home" location. There is a small bug with this within the screen refreshing... Also worked on the presentation for the end of sprint 2. 
 
-# Total: 49.75 Hours
+# Total: 51.75 Hours

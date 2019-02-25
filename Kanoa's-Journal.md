@@ -45,4 +45,7 @@ Created a homepage for job seekers. This page has an activity feed that currentl
 ### **2/20/19 (2 hours)**
 Created a branch and successfully put the homepage and component I created into the branch.
 
-# **Total: 28 hours**
+### **2/23/19 (0.5 hours)**
+Did some work on the Sprint 2 presentation.
+
+# **Total: 28.5 hours**

@@ -61,4 +61,10 @@ Really dove down into the authentication issue today. The idea was to first add 
 ### 2/20/19 (2.5 hours)
 Met with the team for our weekly team meeting. Talked about progress we had each made updating each other on roadblocks and stuff. We then work-shopped app flow for the user setup scenes, specifically transportation information. Finished proof of concept for an user logging in via their phone. Next steps will be understanding better the solution in regards to state which seems to be a large part of logging in.
 
-# TOTAL HOURS: 49.5
+### 2/23/19 (1 hour)
+Started up documentation for Sprint 2 report. Created backlog items for Sprint 3.
+
+### 2/24/19 (2 hours)
+Worked on presentation materials for Sprint 2. Talked about presentation specifics and added Sprint 3 backlog items into ZenHub.
+
+# TOTAL HOURS: 52.5

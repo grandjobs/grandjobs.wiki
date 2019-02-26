@@ -48,4 +48,7 @@ Created a branch and successfully put the homepage and component I created into 
 ### **2/23/19 (0.5 hours)**
 Did some work on the Sprint 2 presentation.
 
-# **Total: 28.5 hours**
+### **2/25/19 (1 hour)**
+Group meeting
+
+# **Total: 29.5 hours**

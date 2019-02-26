@@ -74,4 +74,8 @@ Worked more on creating the drawer structure for the employer homepage. Was unab
 
 Worked on the sprint presentation and met with the group to finish up the presentation.
 
-# Total: 53 Hours 
+### 2/26/19 (1 Hour)
+
+Met with sponsor to talk further about the application and update information.
+
+# Total: 54 Hours 

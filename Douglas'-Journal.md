@@ -67,4 +67,10 @@ Started up documentation for Sprint 2 report. Created backlog items for Sprint 3
 ### 2/24/19 (2 hours)
 Worked on presentation materials for Sprint 2. Talked about presentation specifics and added Sprint 3 backlog items into ZenHub.
 
-# TOTAL HOURS: 52.5
+### 2/26/19 (1 hour)
+Met with sponsor to talk about project progress and raise questions about skill list. The skill list was not obtained so we talked about it for the majority of the meeting and discussed the possibility of all of us meeting up with her contact at GRCC to talk as a group.
+
+### 2/27/19 (3.5 hours)
+Worked on understanding login behavior and authentication persistence. Came to the conclusion that the device itself is storing some sort of data about the persistence of login and that we should probably just trust it for now to move on with development.
+
+# TOTAL HOURS: 57

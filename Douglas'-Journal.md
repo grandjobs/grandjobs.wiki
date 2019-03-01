@@ -70,7 +70,7 @@ Worked on presentation materials for Sprint 2. Talked about presentation specifi
 ### 2/26/19 (1 hour)
 Met with sponsor to talk about project progress and raise questions about skill list. The skill list was not obtained so we talked about it for the majority of the meeting and discussed the possibility of all of us meeting up with her contact at GRCC to talk as a group.
 
-### 2/27/19 (3.5 hours)
-Worked on understanding login behavior and authentication persistence. Came to the conclusion that the device itself is storing some sort of data about the persistence of login and that we should probably just trust it for now to move on with development.
+### 2/27/19 (5 hours)
+Worked on understanding login behavior and authentication persistence. Came to the conclusion that the device itself is storing some sort of data about the persistence of login and that we should probably just trust it for now to move on with development. Also made the login screens more presentable as well as learned how to extract UID and identify if an user already exists in the database. Next step is to pass UID to the account setup or homepage screen.
 
-# TOTAL HOURS: 57
+# TOTAL HOURS: 58.5

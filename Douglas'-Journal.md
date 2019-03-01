@@ -73,4 +73,7 @@ Met with sponsor to talk about project progress and raise questions about skill 
 ### 2/27/19 (5 hours)
 Worked on understanding login behavior and authentication persistence. Came to the conclusion that the device itself is storing some sort of data about the persistence of login and that we should probably just trust it for now to move on with development. Also made the login screens more presentable as well as learned how to extract UID and identify if an user already exists in the database. Next step is to pass UID to the account setup or homepage screen.
 
-# TOTAL HOURS: 58.5
+### 3/1/19 (3 hours)
+//content later, already added hours to total
+
+# TOTAL HOURS: 61.5

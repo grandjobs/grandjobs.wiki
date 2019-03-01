@@ -10,73 +10,76 @@ First meeting with the sponsor. Talked about the overall image/goal for the proj
 ### 01/17/2019 (.75 Hours)
 Another online meeting with the team to work on the prospectus.
 
-### 01/27/2018 (6 Hours)
+### 01/27/2019 (6 Hours)
 Worked a bunch on the feasibility doc. Also played around with expo stuff.
 
-### 01/30/2018 (4 Hours)
+### 01/30/2019 (4 Hours)
 Getting familiar with react and expo. Made a basic start page for the employers / job seekers.
 
-### 01/31/2018 (2 Hours)
+### 01/31/2019 (2 Hours)
 Worked on getting scenes to change throughout react. (Not working the way that I expected...)
 
-### 02/01/2018 (1 Hour)
+### 02/01/2019 (1 Hour)
 Completed work on the presentation for the feasibility.
 
-### 02/03/2018 (4 Hours)
+### 02/03/2019 (4 Hours)
 Finally got the transitions for the pages to work in react. Now working on the User account setup. 
 
-### 02/04/2018 (1.5 Hours)
+### 02/04/2019 (1.5 Hours)
 Attempted some changes with the application section. Also added a background to the login screen.
 
-### 02/05/2018 (3.5 Hours)
+### 02/05/2019 (3.5 Hours)
 Did a bunch of work with the login screen. Made some big UI changes, and finished a rough sketch of the applications login screen.
 
-### 02/06/2018 (2.5 Hours)
+### 02/06/2019 (2.5 Hours)
 Team meeting to talk about many different parts of the project. Went over a rough story board of the application, meeting times for the future, sponsor meetings, DB requirements, and more.
 
-### 02/07/2018 (1.0 Hours)
+### 02/07/2019 (1.0 Hours)
 Worked on the basics of the "skills" page for the user.
 
-### 02/10/2018 (1.5 Hours)
+### 02/10/2019 (1.5 Hours)
 Finished working on the sprint 1 repo for the wiki.
 
-### 02/11/2018 (2.5 Hours)
+### 02/11/2019 (2.5 Hours)
 More changes to the skills page. Basically just trying to work on a UI that makes sense for the user.
 
-### 02/12/2018 (2.5 Hours)
+### 02/12/2019 (2.5 Hours)
 Meeting with sponsor. Also talked with the team after the meeting about some new expectations we have for the application.
 
-### 02/13/2018 (2.0 Hours)
+### 02/13/2019 (2.0 Hours)
 Team meeting to talk about new plans for the project. Also did some major fixes to our git repo.
 
-### 02/14/2018 (3.0 Hours)
+### 02/14/2019 (3.0 Hours)
 Finally got fonts to import across IOS and Android. Also changed the design of the skills page to be easier for the user to select their skills.
 
-### 02/17/2018 (2.0 Hours)
+### 02/17/2019 (2.0 Hours)
 Worked on spawning in elements within a loop for react. This will come in to play when we receive the data set from our sponsor for skills and such. Also fixed some formatting issues I had in the past.
 
-### 02/18/2018 (2.5 Hours)
+### 02/18/2019 (2.5 Hours)
 Finally figured out how to get a list of elements to change their state after the application loads. Also added logic for the user interaction with the skill/cert labels.
 
-02/20/2018 (1.5 Hours)
+###02/20/2019 (1.5 Hours)
 Weekly team meeting. Discussed the layout of how the user transport should be designed. Also discussed potential layouts for the user/employee job boards. 
 
-### 02/22/2018 (3 Hours)
+### 02/22/2019 (3 Hours)
 Now keeping track of the active tasks/certs that the user defines. Also implemented google maps to the application so the user can select their desired area. (This part has not been implemented yet.)
 
-### 02/22/2018 (3.5 Hours)
+### 02/22/2019 (3.5 Hours)
 Worked on adding markers to the google maps page. The user is now able to put a pin down of their "home" location. There is a small bug with this within the screen refreshing... Also worked on the presentation for the end of sprint 2. 
 
-### 02/24/2018 (3 Hours)
+### 02/24/2019 (3 Hours)
 Worked on the slides for the presentation. Also added planned out my projected progress for my next sprint.
 
-### 02/26/2018 (1 Hour)
+### 02/26/2019 (1 Hour)
 Sponsor meeting to discuss current progress and future progress for the application.
 
-### 02/27/2018 (1.5 Hours)
+### 02/27/2019 (1.5 Hours)
 Team meeting replaced by coding section. Worked on a different layout for the maps implementation. (I ended up scrapping almost all of these ideas so this work was kind of pointless :( )
 
-### 02/28/2018 (1 Hour)
+### 02/28/2019 (1 Hour)
 Changed the way I wanted to go about the map layout. I feel much better about the design of this page now.
 
-# Total: 58.25 Hours
+### 03/01/2019 (2.5 Hours)
+Added a new page where the user can pick how far they want to work from home. Also fixed some formatting issues I had in the past as well.
+
+# Total: 60.75 Hours

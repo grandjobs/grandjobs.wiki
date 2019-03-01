@@ -67,4 +67,16 @@ Now keeping track of the active tasks/certs that the user defines. Also implemen
 ### 02/22/2018 (3.5 Hours)
 Worked on adding markers to the google maps page. The user is now able to put a pin down of their "home" location. There is a small bug with this within the screen refreshing... Also worked on the presentation for the end of sprint 2. 
 
-# Total: 51.75 Hours
+### 02/24/2018 (3 Hours)
+Worked on the slides for the presentation. Also added planned out my projected progress for my next sprint.
+
+### 02/26/2018 (1 Hour)
+Sponsor meeting to discuss current progress and future progress for the application.
+
+### 02/27/2018 (1.5 Hours)
+Team meeting replaced by coding section. Worked on a different layout for the maps implementation. (I ended up scrapping almost all of these ideas so this work was kind of pointless :( )
+
+### 02/28/2018 (1 Hour)
+Changed the way I wanted to go about the map layout. I feel much better about the design of this page now.
+
+# Total: 58.25 Hours

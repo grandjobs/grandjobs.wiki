@@ -74,6 +74,8 @@ Met with sponsor to talk about project progress and raise questions about skill 
 Worked on understanding login behavior and authentication persistence. Came to the conclusion that the device itself is storing some sort of data about the persistence of login and that we should probably just trust it for now to move on with development. Also made the login screens more presentable as well as learned how to extract UID and identify if an user already exists in the database. Next step is to pass UID to the account setup or homepage screen.
 
 ### 3/1/19 (3 hours)
-//content later, already added hours to total
+Worked on authentication. Restructured code to check if the user exists in Firebase outside of the render function. This is necessary as the paradigm for react native states that there cannot be asynchronous code inside the render block. So I had to rework the render function to display a temporary screen 'we waiting on stuff yo' while I perform my check on Firebase then update the state variables which re calls render with the appropriate pages.
+
+### 3/3/19 
 
 # TOTAL HOURS: 61.5

@@ -78,4 +78,8 @@ Worked on the sprint presentation and met with the group to finish up the presen
 
 Met with sponsor to talk further about the application and update information.
 
-# Total: 54 Hours 
+### 3/3/19 (5 Hours)
+
+Completed the "hamburger menu" for the employer home screen.I then worked out a proof of concept for when we implement notifications/update items into a scrolling list. 
+
+# Total: 59 Hours 

@@ -76,6 +76,7 @@ Worked on understanding login behavior and authentication persistence. Came to t
 ### 3/1/19 (3 hours)
 Worked on authentication. Restructured code to check if the user exists in Firebase outside of the render function. This is necessary as the paradigm for react native states that there cannot be asynchronous code inside the render block. So I had to rework the render function to display a temporary screen 'we waiting on stuff yo' while I perform my check on Firebase then update the state variables which re calls render with the appropriate pages.
 
-### 3/3/19 
+### 3/3/19 (2 hours)
+Re-worked the way I check to see if an user is registered. Expanded the checks to check if an the registered variable is defined, then logically if it is whether or not it is true. This eliminated the looping behavior and should be the last large structural addition to the user authentication file. Next steps will be attaching it to the user homepage if an user is registered. This should be a minor step. The scene is already logically attached to the account setup for unregistered users.
 
-# TOTAL HOURS: 61.5
+# TOTAL HOURS: 63.5

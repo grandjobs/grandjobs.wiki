@@ -82,7 +82,7 @@ Changed the way I wanted to go about the map layout. I feel much better about th
 ### 03/01/2019 (2.5 Hours)
 Added a new page where the user can pick how far they want to work from home. Also fixed some formatting issues I had in the past as well.
 
-### 03/05/2019 (2.0 Hours)
-Finished setup pages for the account. Also did a large merge with my branch to master. Also had to fix some issues with DS_Store being on the repo.
+### 03/05/2019 (3.0 Hours)
+Finished setup pages for the account. Also did a large merge with my branch to master. Also had to fix some issues with DS_Store being on the repo. Also did research on react drawers to check for a better implementation on both platforms.
 
-# Total: 62.75 Hours
+# Total: 63.75 Hours

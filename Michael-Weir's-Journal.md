@@ -82,4 +82,8 @@ Met with sponsor to talk further about the application and update information.
 
 Completed the "hamburger menu" for the employer home screen.I then worked out a proof of concept for when we implement notifications/update items into a scrolling list. 
 
-# Total: 59 Hours 
+## 3/7/19 (2 Hours)
+
+Worked on making the design of the employer-side of the application similar to the job-seeker side. Also began brainstorming and tampering with the home screen to figure out a layout/design.
+
+# Total: 61 Hours 

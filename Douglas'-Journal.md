@@ -79,4 +79,7 @@ Worked on authentication. Restructured code to check if the user exists in Fireb
 ### 3/3/19 (2 hours)
 Re-worked the way I check to see if an user is registered. Expanded the checks to check if an the registered variable is defined, then logically if it is whether or not it is true. This eliminated the looping behavior and should be the last large structural addition to the user authentication file. Next steps will be attaching it to the user homepage if an user is registered. This should be a minor step. The scene is already logically attached to the account setup for unregistered users.
 
-# TOTAL HOURS: 63.5
+### 3/8/19 (1.5 hours)
+Spent some time merging the user authentication solution into the master branch. Ran into problems with the package-lock.json file. Had to improvise, adapt, and overcome.
+
+# TOTAL HOURS: 65

@@ -85,4 +85,7 @@ Added a new page where the user can pick how far they want to work from home. Al
 ### 03/05/2019 (3.0 Hours)
 Finished setup pages for the account. Also did a large merge with my branch to master. Also had to fix some issues with DS_Store being on the repo. Also did research on react drawers to check for a better implementation on both platforms.
 
-# Total: 63.75 Hours
+### 03/08/2019 (4.0 Hours)
+Added a new object (technically class?) that will store all of the user info. This object is now slowly built as the user adds their info through the main pages. The UserInfo page then uses this object to display the users current info to the screen. (ideally they can edit these from this page) 
+
+# Total: 67.75 Hours

@@ -86,4 +86,8 @@ Completed the "hamburger menu" for the employer home screen.I then worked out a 
 
 Worked on making the design of the employer-side of the application similar to the job-seeker side. Also began brainstorming and tampering with the home screen to figure out a layout/design.
 
-# Total: 61 Hours 
+### 3/10/19 (1.5 Hours)
+
+Worked on the report and uploaded ZenHub issues for Sprint 4.
+
+# Total: 62.5 Hours 

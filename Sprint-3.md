@@ -94,8 +94,9 @@ Create a rough template of how a job info screen may look when the user is inter
 ### Summary:
 Below (Figure 1) is a screen capture of our burndown chart. // more here when chart is available
 
-** picture here **
-Figure 1: Sprint 3 Burndown Chart
+![alt text](https://github.com/grandjobs/grandjobs/blob/master/WIKI/Capture.PNG "Burn")
+_Figure 1: Sprint 1 Burndown Chart_
+
 
 ## Issues moved to Sprint 4:
 * Upload employer data to firebase

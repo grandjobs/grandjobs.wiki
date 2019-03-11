@@ -1,7 +1,7 @@
 ### Prepared by: Douglas W., Kanoa E., Ryan W., and Michael W.
 
 ## Introduction:
-This report details the intended progress, progress reflection,  and problems encountered during Sprint 3; as well as the project progress for Sprint 4.
+This report details the intended progress, progress reflection,  and problems encountered during Sprint 3; as well as the projected progress for Sprint 4.
 ## Intended Progress:
 ### User Info Page:
 The user info page will display all of the information that the user has given to the application. Along with this, the user should be able to modify all of the information that they gave the application (Except for the phone number). 
@@ -12,7 +12,7 @@ Pages that still need to be added: transport type (public or car), home distance
 There is a bug where the map will reset itself whenever a marker is placed. Ideally we do not want this behavior in the application.
 
 ### Firebase Authentication Concepts:
-Once we made the decision to use Firebase’s pre-existing suite of authentication tools the next logical step was to investigate how Firebase handles authentication. The idea being that a fuller understanding of the API will help us deploy a more robust authentication solution for this project.
+Once we made the decision to use Firebase’s preexisting suite of authentication tools the next logical step was to investigate how Firebase handles authentication. The idea being that a fuller understanding of the API will help us deploy a more robust authentication solution for this project.
 
 ### Pass UID to Account Setup:
 A basic skim of the Firebase authentication portal in the Firebase console revealed that the each user has a globally unique UID which is a hash code that correlates to an users authentication profile. We will be using this to identify user records in our database so we must find a way to extrapolate this to be able to pull the correct user records when somebody signs in and thusly display them the correct homepage, skills list, bus route selections, etc.
@@ -55,18 +55,19 @@ As we have progressed through our Sprints our understanding of the agile Scrum t
 With each sprint we are finding new things we would like to include within gathering information and design. Now that we are more familiar and on the same page on the outlook of our application we have been able to progress greatly.
 
 ### *Add skills to application:
-Unfortunately, our sponsor was not able to provide us with the list, so we are pushing this back for a later sprint. It is unsure of when this will be, so it will most likely be added in the middle of another sprint. We do however have tentative plans to create a small script to allow us to 
+Unfortunately, our sponsor was not able to provide us with the list, so we are pushing this back for a later sprint. It is unsure of when this will be, so it will most likely be added in the middle of another sprint. We do however have tentative plans to create a small script to allow us to build us a stand-in list to start demonstrating the app’s functionality and allow further testing/design decisions. 
 
 
 ## Problems Encountered:
 
 ### Package-lock.json:
-An unexpected issue arose when trying to merge the authentication testing branch into the master branch. There were expected merge conflicts in files that had been modified such as App.js and AccountSetup.js but the package-lock.json file also had merge conflicts. This is a file that previously had never caused issues but for this merge it did. Unfortunately this file is over 8000 lines long and many of the merge conflicts were hundreds of lines long so the standard approach to dealing with merge conflicts was not going to work. //doug tofinish //ryan can add if you want he knows ;)
+An unexpected issue arose when trying to merge the authentication testing branch into the master branch. There were expected merge conflicts in files that had been modified such as App.js and AccountSetup.js but the package-lock.json file also had merge conflicts. This is a file that previously had never caused issues but for this merge it did. Unfortunately this file is over 8000 lines long and many of the merge conflicts were hundreds of lines long so the standard approach to dealing with merge conflicts was not going to work. We were able to get a functioning master branch by copying the package-lock file from the authentication branch, however it is unclear if this strategy will work for further merges.
 
 ### React Navigation:
 We were unaware that when we would try to create a new type of navigation in our application, that this would create an issue with our existing native flux-router navigation. Luckily; when creating a drawer navigation, we found that react has an import for a drawer navigator without needing to fully commit to a drawer navigation application.
 
 ### *Need for Skills List:
+We are quickly approaching the time in our development where we will begin to need a list of skills to continue developing. Things like employer job creation, finalization of the user’s profile creation, the backend skill suggestion/matching algorithm, and many more will all need at least some base level skill list. As mentioned above we have tentative plans to create a small script to start building ourselves a temporary list.
 
 ## Projected Progress:
 
@@ -76,8 +77,8 @@ We plan to finalize our designs and templates for the homepages. This will allow
 ### Employer Data:
 When loading the homepage screen, we plan to have updates/notifications for the employer to begin the use of our application.
 
-### Sponsor Critiques of Framework/Functionality:
-We are going to meet with the sponsor and schedule another meeting.
+### Meetings with Sponsor and potential Employer:
+We have scheduled a meeting with our sponsor and a potential employer(Cascade Engineering) to discuss next steps in development. We are looking for several things including: how employers will interact with the app, some potential skills an employer might look for to help guide us in creation/fine tuning of the skills list, and hopefully a demonstration of the apps base level functionality. We may also schedule a separate meeting with the sponsor prior to this employer meeting to help build an agenda for the meeting with the employer.
 
 ### Slider for User side:
 Here we want to implement a navigation slider for the user side of the application. This will allow them to navigate to necessary pages with ease. 
@@ -87,6 +88,21 @@ Currently the edit pages take the user back to the login screens. I would like f
 
 ### Template page for job info:
 Create a rough template of how a job info screen may look when the user is interested in finding more.
+
+### Polish User Authentication Pages:
+Although the user authentication solution is finished and stylized it is only done at a basic level. We would still like to spend some time changing the look and feel of it a bit. Perhaps change up some of the messages and the layout of the buttons/text on the pages. This is not a priority just something we would like to have done by the end of Sprint 4.
+
+### Create Employer Authentication Solution:
+After creating the user authentication solution we now need to do the same thing for the employer. This should not be that difficult given that we already have knowledge about the Firebase authentication API and the login with email and password should not require reCAPTCHA.
+
+### Create Add User/Employer to Firebase Function:
+After finishing the employer side of authentication the next step is to create functions to translate the info gathered in account setup to Firebase records. This should be easy enough since we already have experience adding things to the database from the adventure gathering bus route information.
+
+### Script to Create Skills List:
+We want to write a small script to provide a simple interface to add skills to a temporary skill list. This will include a confirmation which does a search for partial matches in the list to prevent redundant entries.
+
+### Lay Groundwork for Matching Algorithm:
+This task is somewhat dependent on the existence of our list of skills, however we should be able to create some of the framework for the algorithm without sample data. The algorithm will be using graph theory to maintain a record of relationships of correlations between skills and then using those relationships to make suggestions to the user. Without the actual list this will most likely just be a framework.
 
 ## Update of Burndown Chart:
 	
@@ -112,4 +128,4 @@ _Figure 1: Sprint 1 Burndown Chart_
 ## Conclusion:
 We are happy with our progress for Sprint 3. While we are still finalizing the information that we are to include in our application, we are still able to be productive and finish multiple milestones to begin working on functionality. With our weekly meetings, we are able to stay on the same page and help each other implement and finish our ideas. We plan on continuing in this direction and start working more closely in order for each of us to be satisfied with our final product.
 
-The main objective for Sprint 4 is to ….. //needs finishing
+The main objective for Sprint 4 is to get the app to a point where we can start getting employers/users involved.

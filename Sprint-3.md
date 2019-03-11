@@ -124,6 +124,10 @@ _Figure 1: Sprint 1 Burndown Chart_
 * Slider for User side
 * Change edit pages for user
 * Template page for job info
+* Lay Groundwork for Matching Algorithm
+* Script to Create Skills List
+* Create Employer Authentication Solution
+* Polish User Authentication Pages
 
 ## Conclusion:
 We are happy with our progress for Sprint 3. While we are still finalizing the information that we are to include in our application, we are still able to be productive and finish multiple milestones to begin working on functionality. With our weekly meetings, we are able to stay on the same page and help each other implement and finish our ideas. We plan on continuing in this direction and start working more closely in order for each of us to be satisfied with our final product.

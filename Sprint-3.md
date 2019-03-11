@@ -54,7 +54,7 @@ As we have progressed through our Sprints our understanding of the agile Scrum t
 ### Employer Info and Homepage:
 With each sprint we are finding new things we would like to include within gathering information and design. Now that we are more familiar and on the same page on the outlook of our application we have been able to progress greatly.
 
-### *Add skills to application:
+### Add skills to application:
 Unfortunately, our sponsor was not able to provide us with the list, so we are pushing this back for a later sprint. It is unsure of when this will be, so it will most likely be added in the middle of another sprint. We do however have tentative plans to create a small script to allow us to build us a stand-in list to start demonstrating the app’s functionality and allow further testing/design decisions. 
 
 
@@ -66,7 +66,7 @@ An unexpected issue arose when trying to merge the authentication testing branch
 ### React Navigation:
 We were unaware that when we would try to create a new type of navigation in our application, that this would create an issue with our existing native flux-router navigation. Luckily; when creating a drawer navigation, we found that react has an import for a drawer navigator without needing to fully commit to a drawer navigation application.
 
-### *Need for Skills List:
+### Need for Skills List:
 We are quickly approaching the time in our development where we will begin to need a list of skills to continue developing. Things like employer job creation, finalization of the user’s profile creation, the backend skill suggestion/matching algorithm, and many more will all need at least some base level skill list. As mentioned above we have tentative plans to create a small script to start building ourselves a temporary list.
 
 ## Projected Progress:

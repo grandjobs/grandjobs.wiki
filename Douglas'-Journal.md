@@ -82,4 +82,7 @@ Re-worked the way I check to see if an user is registered. Expanded the checks t
 ### 3/8/19 (1.5 hours)
 Spent some time merging the user authentication solution into the master branch. Ran into problems with the package-lock.json file. Had to improvise, adapt, and overcome.
 
-# TOTAL HOURS: 65
+### 3/10/19 (2 hours)
+Wrote up parts of the Sprint 3 report. Loaded issues for Sprint 4 into ZenHub
+
+# TOTAL HOURS: 67

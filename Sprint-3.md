@@ -79,7 +79,6 @@ When loading the homepage screen, we plan to have updates/notifications for the 
 ### Sponsor Critiques of Framework/Functionality:
 We are going to meet with the sponsor and schedule another meeting.
 
-
 ### Slider for User side:
 Here we want to implement a navigation slider for the user side of the application. This will allow them to navigate to necessary pages with ease. 
 
@@ -92,7 +91,7 @@ Create a rough template of how a job info screen may look when the user is inter
 ## Update of Burndown Chart:
 	
 ### Summary:
-Below (Figure 1) is a screen capture of our burndown chart. // more here when chart is available
+Below (Figure 1) is a screen capture of our burndown chart. Here we can see that we are improving with the agile methodology (especially compared to our first sprint). We can also see that there are some tasks that have not been closed out. As explained above, we are moving these issues to the next sprint.
 
 ![alt text](https://github.com/grandjobs/grandjobs/blob/master/WIKI/Capture.PNG "Burn")
 _Figure 1: Sprint 1 Burndown Chart_

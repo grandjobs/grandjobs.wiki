@@ -62,7 +62,8 @@ Unfortunately, our sponsor was not able to provide us with the list, so we are p
 
 ### Package-lock.json:
 An unexpected issue arose when trying to merge the authentication testing branch into the master branch. There were expected merge conflicts in files that had been modified such as App.js and AccountSetup.js but the package-lock.json file also had merge conflicts. This is a file that previously had never caused issues but for this merge it did. Unfortunately this file is over 8000 lines long and many of the merge conflicts were hundreds of lines long so the standard approach to dealing with merge conflicts was not going to work. //doug tofinish //ryan can add if you want he knows ;)
-React Navigation:
+
+### React Navigation:
 We were unaware that when we would try to create a new type of navigation in our application, that this would create an issue with our existing native flux-router navigation. Luckily; when creating a drawer navigation, we found that react has an import for a drawer navigator without needing to fully commit to a drawer navigation application.
 
 ### *Need for Skills List:

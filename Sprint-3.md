@@ -98,19 +98,18 @@ Below (Figure 1) is a screen capture of our burndown chart. // more here when ch
 Figure 1: Sprint 3 Burndown Chart
 
 ## Issues moved to Sprint 4:
-Upload employer data to firebase
-Maps resize bug
+* Upload employer data to firebase
+* Maps resize bug
 
 ## Issues created for Sprint 4:
-Finalize a design for homepages
-Firebase auth for homepage data
-Create homepage welcome notifications for first load
-Slider for User side
-Change edit pages for user
-Template page for job info
+* Finalize a design for homepages
+* Firebase auth for homepage data
+* Create homepage welcome notifications for first load
+* Slider for User side
+* Change edit pages for user
+* Template page for job info
 
 ## Conclusion:
-
 We are happy with our progress for Sprint 3. While we are still finalizing the information that we are to include in our application, we are still able to be productive and finish multiple milestones to begin working on functionality. With our weekly meetings, we are able to stay on the same page and help each other implement and finish our ideas. We plan on continuing in this direction and start working more closely in order for each of us to be satisfied with our final product.
 
 The main objective for Sprint 4 is to ….. //needs finishing

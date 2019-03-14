@@ -90,4 +90,8 @@ Worked on making the design of the employer-side of the application similar to t
 
 Worked on the report and uploaded ZenHub issues for Sprint 4.
 
+### 3/13/19 (1 Hour)
+
+Met with the team to discuss the progress and further steps.
+
 # Total: 62.5 Hours 

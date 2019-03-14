@@ -88,4 +88,10 @@ Finished setup pages for the account. Also did a large merge with my branch to m
 ### 03/08/2019 (4.0 Hours)
 Added a new object (technically class?) that will store all of the user info. This object is now slowly built as the user adds their info through the main pages. The UserInfo page then uses this object to display the users current info to the screen. (ideally they can edit these from this page) 
 
-# Total: 67.75 Hours
+### 03/10/2019 (2.0 Hours)
+Worked on the sprint 3 report. Also created new goals for sprint 4.
+
+### 03/13/2019 (1.0 Hour)
+Team meeting where we discussed goals for the sprint. We also updated each other on where we are at with our current branches.
+
+# Total: 70.75 Hours

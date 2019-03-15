@@ -91,4 +91,7 @@ Got started on the employer side of authentication. Got stopped when considering
 ### 3/13/19 (1 hour)
 Team meeting with the group to discuss development progress and do some work on the whiteboard about how the separate lines of development were going to start coming together.
 
-# TOTAL HOURS: 69
+### 3/14/19 (3 hours)
+Worked on weaving current the current job seeker authentication solution into the bigger picture. Also did work re-structuring various launch elements of the app to fit into the most recent understanding of the app's flow. Did the majority of the work for the employer authentication solution.
+
+# TOTAL HOURS: 72

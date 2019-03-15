@@ -85,4 +85,10 @@ Spent some time merging the user authentication solution into the master branch.
 ### 3/10/19 (2 hours)
 Wrote up parts of the Sprint 3 report. Loaded issues for Sprint 4 into ZenHub
 
-# TOTAL HOURS: 67
+### 3/12/19 (1 hour)
+Got started on the employer side of authentication. Got stopped when considering the bigger picture of how authentication fits into the app.
+
+### 3/13/19 (1 hour)
+Team meeting with the group to discuss development progress and do some work on the whiteboard about how the separate lines of development were going to start coming together.
+
+# TOTAL HOURS: 69

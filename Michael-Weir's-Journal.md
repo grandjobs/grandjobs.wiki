@@ -90,8 +90,8 @@ Worked on making the design of the employer-side of the application similar to t
 
 Worked on the report and uploaded ZenHub issues for Sprint 4.
 
-### 3/13/19 (1 Hour)
+### 3/13/19 (3 Hours)
 
-Met with the team to discuss the progress and further steps.
+Met with the team to discuss the progress and further steps. Also worked on the homepage and other input text to have variables that are easily uploaded to Firebase. Also fixed the issue within ios where you can swipe gesture between all screens.
 
-# Total: 62.5 Hours 
+# Total: 64.5 Hours 

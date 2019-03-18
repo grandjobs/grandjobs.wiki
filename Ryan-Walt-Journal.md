@@ -94,4 +94,10 @@ Worked on the sprint 3 report. Also created new goals for sprint 4.
 ### 03/13/2019 (1.0 Hour)
 Team meeting where we discussed goals for the sprint. We also updated each other on where we are at with our current branches.
 
-# Total: 70.75 Hours
+### 03/14/2019 (2.0 Hours)
+Added edit prompts for the user to change name and email. 
+
+### 03/17/2019 (3.0 Hours)
+Edited the side menu for the user page. Also added the ability for the user to edit the bus routes that they chose in the past.
+
+# Total: 75.75 Hours

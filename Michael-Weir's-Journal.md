@@ -94,4 +94,8 @@ Worked on the report and uploaded ZenHub issues for Sprint 4.
 
 Met with the team to discuss the progress and further steps. Also worked on the homepage and other input text to have variables that are easily uploaded to Firebase. Also fixed the issue within ios where you can swipe gesture between all screens.
 
-# Total: 64.5 Hours 
+### 3/17/19 (3 Hours)
+
+Worked on the homepage to create the slide out menu and created actions for each side menu item. Also worked on fixes for different screen sizes when viewing other employer side pages.
+
+# Total: 67.5 Hours 

@@ -98,4 +98,10 @@ Met with the team to discuss the progress and further steps. Also worked on the 
 
 Worked on the homepage to create the slide out menu and created actions for each side menu item. Also worked on fixes for different screen sizes when viewing other employer side pages.
 
-# Total: 67.5 Hours 
+### 3/20/19 (2 Hours)
+
+Met with the team to discuss our application and further improvements we can make.
+
+
+
+# Total: 69.5 Hours 

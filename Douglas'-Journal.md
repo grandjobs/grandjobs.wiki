@@ -95,6 +95,9 @@ Team meeting with the group to discuss development progress and do some work on 
 Worked on weaving current the current job seeker authentication solution into the bigger picture. Also did work re-structuring various launch elements of the app to fit into the most recent understanding of the app's flow. Did the majority of the work for the employer authentication solution.
 
 ### 3/17/19 (3 hours)
-Finished up the functionality of the employer side of authentication. Implemented a double check of the password entered and also some error messages if an invalid email address or an email address already in use is entered. Also tied the solution to land users on the appropriate pages (setup or homepage). Did most of the commenting/code cleaning however a bit more is required before merging to master.  
+Finished up the functionality of the employer side of authentication. Implemented a double check of the password entered and also some error messages if an invalid email address or an email address already in use is entered. Also tied the solution to land users on the appropriate pages (setup or homepage). Did most of the commenting/code cleaning however a bit more is required before merging to master.
 
-# TOTAL HOURS: 75
+### 3/20/19 (2.5 hours)
+Met with the team for a group coding session and worked on issues between IOS and Android.
+
+# TOTAL HOURS: 77.5

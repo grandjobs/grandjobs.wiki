@@ -100,4 +100,7 @@ Finished up the functionality of the employer side of authentication. Implemente
 ### 3/20/19 (2.5 hours)
 Met with the team for a group coding session and worked on issues between IOS and Android.
 
-# TOTAL HOURS: 77.5
+### 3/22/19 (2 hours)
+Worked on weaving the authentication components into the app more. Removed the temporary signout button page that pops up if the App detects a signed in user on launch. It now correctly checks to see if that user is employer or user and then directs to the appropriate homepage. User homepage not woven in yet but will be soon.
+
+# TOTAL HOURS: 79.5

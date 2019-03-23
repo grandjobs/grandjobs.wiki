@@ -100,4 +100,11 @@ Added edit prompts for the user to change name and email.
 ### 03/17/2019 (3.0 Hours)
 Edited the side menu for the user page. Also added the ability for the user to edit the bus routes that they chose in the past.
 
-# Total: 75.75 Hours
+### 03/20/2019 (2.0 Hours)
+Team meeting where we updated each other on the changes that we have made. Also used this time to write a little bit of code and fix some formatting issues between IOS and Android.
+
+### 03/23/2019 (5.0 Hours)
+Started and finished a home page for the user from scratch. All cards are rendered from loops for an easy firebase implementation. Also finished an outline for the job info page. Includes all information of the job description, skills, location, etc...  
+
+
+# Total: 83.75 Hours

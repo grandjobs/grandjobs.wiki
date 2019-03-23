@@ -103,4 +103,7 @@ Met with the team for a group coding session and worked on issues between IOS an
 ### 3/22/19 (2 hours)
 Worked on weaving the authentication components into the app more. Removed the temporary signout button page that pops up if the App detects a signed in user on launch. It now correctly checks to see if that user is employer or user and then directs to the appropriate homepage. User homepage not woven in yet but will be soon.
 
-# TOTAL HOURS: 79.5
+### 3/23/19 (2.5 hours)
+Completed the adding users to firebase; however currently directing to the userInfoPage, but the goal is to eventually direct them to the user homepage. The app start page also now checks correctly for a seeker user but doesn't direct them anywhere yet (lack of user homepage). Last steps before merging the branch are to clean up the code, add error checking to some inputs, and add comments. Woot.
+
+# TOTAL HOURS: 82

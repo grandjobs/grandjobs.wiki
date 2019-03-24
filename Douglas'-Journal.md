@@ -106,4 +106,7 @@ Worked on weaving the authentication components into the app more. Removed the t
 ### 3/23/19 (2.5 hours)
 Completed the adding users to firebase; however currently directing to the userInfoPage, but the goal is to eventually direct them to the user homepage. The app start page also now checks correctly for a seeker user but doesn't direct them anywhere yet (lack of user homepage). Last steps before merging the branch are to clean up the code, add error checking to some inputs, and add comments. Woot.
 
-# TOTAL HOURS: 82
+### 3/24/19 (3 hours //tochange)
+Extensively restructured the seeker authentication and minimally restructured the employer authentication to better reflect react programming paradigm and also clean code. Adding input verification to user authentication.
+
+# TOTAL HOURS: 85

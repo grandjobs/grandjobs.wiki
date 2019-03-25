@@ -103,5 +103,9 @@ Worked on the homepage to create the slide out menu and created actions for each
 Met with the team to discuss our application and further improvements we can make.
 
 
+### 3/24/19 (6 Hours)
 
-# Total: 69.5 Hours 
+Worked on employer homepage functionality and created new pages for job replies and viewing a profile. Also worked on the power point with the team.
+
+
+# Total: 75.5 Hours 

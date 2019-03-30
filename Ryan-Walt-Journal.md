@@ -106,5 +106,17 @@ Team meeting where we updated each other on the changes that we have made. Also 
 ### 03/23/2019 (5.0 Hours)
 Started and finished a home page for the user from scratch. All cards are rendered from loops for an easy firebase implementation. Also finished an outline for the job info page. Includes all information of the job description, skills, location, etc...  
 
+### 03/24/2019 (2.0 Hours)
+Worked on the presentation for the end of the sprint. Also merged some code to master for the demo.
 
-# Total: 83.75 Hours
+### 03/25/2019 (1.0 Hour)
+A couple of last minute fixes for the demo.
+
+### 03/28/2019 (1.0 Hour)
+Meeting with sponsor at Cascade Engineering to get some information on the skills list that we want to have implemented into our app.
+
+### 03/28/2019 (3.0 Hours)
+Added a whole bunch of comments to my side of the code. Also started to work on a universal stylesheet for the application. 
+
+
+# Total: 90.75 Hours

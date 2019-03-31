@@ -107,5 +107,9 @@ Met with the team to discuss our application and further improvements we can mak
 
 Worked on employer homepage functionality and created new pages for job replies and viewing a profile. Also worked on the power point with the team.
 
+3/25/19 (1 Hour)
+
+Met with team to discuss the presentation.
+
 
 # Total: 75.5 Hours 

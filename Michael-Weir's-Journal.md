@@ -112,4 +112,4 @@ Worked on employer homepage functionality and created new pages for job replies 
 Met with team to discuss the presentation.
 
 
-# Total: 75.5 Hours 
+# Total: 76.5 Hours 

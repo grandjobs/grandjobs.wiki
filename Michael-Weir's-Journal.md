@@ -111,5 +111,9 @@ Worked on employer homepage functionality and created new pages for job replies 
 
 Met with team to discuss the presentation.
 
+4/02/2019 (3 Hours)
 
-# Total: 76.5 Hours 
+Added functionality to employer side homepage buttons, as well as buttons in employer-side replies. Began looking into how to implement a deletion method for deleting cards. Homepage now uses data from logged in account.
+
+
+# Total: 79.5 Hours 

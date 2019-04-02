@@ -106,12 +106,11 @@ Met with the team to discuss our application and further improvements we can mak
 ### 3/24/19 (6 Hours)
 
 Worked on employer homepage functionality and created new pages for job replies and viewing a profile. Also worked on the power point with the team.
-
-3/25/19 (1 Hour)
+### 3/25/19 (1 Hour)
 
 Met with team to discuss the presentation.
 
-4/02/2019 (3 Hours)
+### 4/02/2019 (3 Hours)
 
 Added functionality to employer side homepage buttons, as well as buttons in employer-side replies. Began looking into how to implement a deletion method for deleting cards. Homepage now uses data from logged in account.
 

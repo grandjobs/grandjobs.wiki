@@ -114,5 +114,9 @@ Met with team to discuss the presentation.
 
 Added functionality to employer side homepage buttons, as well as buttons in employer-side replies. Began looking into how to implement a deletion method for deleting cards. Homepage now uses data from logged in account.
 
+### 4/03/2019 (3 Hours)
 
-# Total: 79.5 Hours 
+Worked on implementing "dismiss" and "remove" buttons for homepage. Also implemented Firebase upload for an employer to create listing.
+
+
+# Total: 82.5 Hours 

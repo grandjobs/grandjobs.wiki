@@ -118,5 +118,9 @@ Added functionality to employer side homepage buttons, as well as buttons in emp
 
 Worked on implementing "dismiss" and "remove" buttons for homepage. Also implemented Firebase upload for an employer to create listing.
 
+### 4/04/2019 (3.5 Hours)
 
-# Total: 82.5 Hours 
+Successfully got information for creating a listing off of firebase into an object for the homepage. Been attempting to parse this information to then be used within cards, but was unsuccessful.
+
+
+# Total: 86 Hours 

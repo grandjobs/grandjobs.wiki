@@ -122,5 +122,9 @@ Worked on implementing "dismiss" and "remove" buttons for homepage. Also impleme
 
 Successfully got information for creating a listing off of firebase into an object for the homepage. Been attempting to parse this information to then be used within cards, but was unsuccessful.
 
+### 4/05/2019 (3 Hours)
 
-# Total: 86 Hours 
+Successfully loaded cards through a loop from Firebase data on employer homepage. Delete method now works, but needs key implementation for each card to identify which card to delete.
+
+
+# Total: 89 Hours 

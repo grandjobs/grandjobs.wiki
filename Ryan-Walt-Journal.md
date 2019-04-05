@@ -118,5 +118,7 @@ Meeting with sponsor at Cascade Engineering to get some information on the skill
 ### 03/28/2019 (3.0 Hours)
 Added a whole bunch of comments to my side of the code. Also started to work on a universal stylesheet for the application. 
 
+### 04/04/2019 (4.0 Hours)
+User info page now pulls all user data from firebase. Data changed on the user side also updates firebase. Also some changes to the overall structure of the userinfopage.
 
-# Total: 90.75 Hours
+# Total: 94.75 Hours

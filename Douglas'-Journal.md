@@ -109,7 +109,13 @@ Completed the adding users to firebase; however currently directing to the userI
 ### 3/24/19 (4 hours)
 Extensively restructured the seeker authentication and minimally restructured the employer authentication to better reflect react programming paradigm and also clean code. Adding input verification to user authentication. Worked with the team to develop our presentation for Sprint 4
 
-### 3/4/19 (1 hour)
+### 4/4/19 (1 hour)
 Worked with Micheal to help teach some Firebase concepts. In the process discovered and fixed a few bugs in employer authentication.
 
-# TOTAL HOURS: 87
+### 4/6/19 (2 hours)
+Worked on figuring out how to pass the uid of a job seeker or an employer between sub-components via props. Also added some values to the employer and seeker profiles in Firebase during account setup.
+
+### 4/7/19 (*6 hours)
+Worked 
+
+# TOTAL HOURS: 89

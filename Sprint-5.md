@@ -61,7 +61,7 @@ For the user side, all of the code has been updated/commented for others to easi
 We have run into some issues with text input components not behaving the same between IOS and Android. These issues seem to go both ways; with text inputs developed on the Android not being easily selectable on the IOS platform, and text inputs developed on the IOS not displaying typed text correctly on the Android side. We are adding this to the list of issues that will hopefully be corrected by the universal stylesheet.
 
 ### How to Keep Track of the User
-One of the issues that came up during this Sprint was the issue of how we would be keeping track of the user when moving between scenes and components. Our initial idea was to use the universally unique UID associated with an user’s authentication profile. We still plan on doing this but are considering moving from a ‘baton passing’ methodology to a 
+One of the issues that came up during this Sprint was the issue of how we would be keeping track of the user when moving between scenes and components. Our initial idea was to use the universally unique UID associated with an user’s authentication profile. We still plan on doing this but are considering moving from a ‘baton passing’ methodology to a global variable that can be accessed from all components.
 
 ### Creating Homepage Cards
 When creating notification cards on our homepage via Firebase data, we ran into a problem with how to do this within an array. Our solution to this problem was then to create a method that would render the cards. This was done by putting all the card data/outline information into an array and then returning the array at the end of the method.

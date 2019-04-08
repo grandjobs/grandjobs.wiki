@@ -115,7 +115,7 @@ Worked with Micheal to help teach some Firebase concepts. In the process discove
 ### 4/6/19 (2 hours)
 Worked on figuring out how to pass the uid of a job seeker or an employer between sub-components via props. Also added some values to the employer and seeker profiles in Firebase during account setup.
 
-### 4/7/19 (*6 hours)
-Worked 
+### 4/7/19 (7.5 hours)
+Worked extensively on various bug fixes and Firebase data integrations. Created our poster for project day and also worked on finishing up our report for Sprint 5.
 
-# TOTAL HOURS: 89
+# TOTAL HOURS: 96.5

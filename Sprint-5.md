@@ -98,7 +98,7 @@ The user should only be displayed that jobs that are within the range that they 
 
 Below is the burndown chart for sprint 5. Within this sprint came a lot of different issues that took more attention than we had hoped. This is what made us create more issues (bug fixes, etc) within the sprint that we then completed as we had discovered them. We also moved a number of issues to next sprint due to these unforeseen issues.
 
-![alt text](https://github.com/grandjobs/grandjobs/blob/master/WIKI/sprint5burndown "Burn")
+![alt text](https://github.com/grandjobs/grandjobs/blob/master/WIKI/sprint5burndown.png)
 _Figure 1: Sprint 5 Burndown Chart_
 
 

@@ -126,9 +126,9 @@ Successfully got information for creating a listing off of firebase into an obje
 
 Successfully loaded cards through a loop from Firebase data on employer homepage. Delete method now works, but needs key implementation for each card to identify which card to delete.
 
-### 4/07/2019 (4 Hours)
+### 4/07/2019 (5 Hours)
 
 Implemented delete on the employer homepage based on the card id. Also fixed a few bug fixes with multiple cards of the same data showing on the home screen. Also worked on the poster and report.
 
 
-# Total: 93 Hours 
+# Total: 94 Hours 

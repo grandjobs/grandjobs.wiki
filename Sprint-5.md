@@ -9,16 +9,16 @@ This report details the intended progress, progress reflection,  and problems en
 For the employer side of the application, our goal was to implemented pushing the “create listing” page data to Firebase to then be pulled onto the employer homepage screen and displayed through cards. On the job seeker side we wanted to be able to display those listings on the user’s homepage.
 
 ### Employer Homepage Functionality
-The employer homepage layout was fully implemented within sprint 4. However, within this sprint the idea was to complete the functionality of the delete/edit buttons within the homepage notification cards. 
+The employer homepage layout was fully implemented within Sprint 4. However, within this Sprint the idea was to complete the functionality of the delete/edit buttons within the homepage notification cards. 
 
 ### Translate Hardcoded Values to Firebase Data
-For this Sprint we had the goal of integrating our created application views with actual data from Firebase. Up until this sprint in many places we have been using hardcoded values or hotfix pulls from Firebase; we sought to move from this to actual data.
+For this Sprint we had the goal of integrating our created application views with actual data from Firebase. Up until this Sprint in many places we have been using hardcoded values or hotfix pulls from Firebase; we sought to move from this to actual data.
 
 ### Firm up Database Structure
-In the earlier stages of our development having the actual structure of our data be static was not so important. We could more or less just fudge the details to get various components and features functioning and just know we might have to slightly alter a line or two of code later. For this sprint we wanted to solidify the structure of things in our database so we could begin accessing the data as it actually would exist.
+In the earlier stages of our development having the actual structure of our data be static was not so important. We could more or less just fudge the details to get various components and features functioning and just know we might have to slightly alter a line or two of code later. For this Sprint we wanted to solidify the structure of things in our database so we could begin accessing the data as it actually would exist.
 
 ### Global Stylesheet
-One of the goals for this sprint was to clean up some of the code throughout each of the applications pages by creating a global stylesheet that each page can reference. This would eliminate the need for every page having to specify the design of the same modules.
+One of the goals for this Sprint was to clean up some of the code throughout each of the applications pages by creating a global stylesheet that each page can reference. This would eliminate the need for every page having to specify the design of the same modules.
 
 ### Filter Contacted Jobs
 The user should be able to separate jobs that they have applied for vs jobs that they have not applied for. To do this, the jobs that they have contacted should be tracked and then filtered throughout the application.
@@ -47,10 +47,10 @@ As intended we were able to successfully firm up the structure of the database. 
 
 
 ### Global Stylesheet
-One of the things that we realized throughout the sprint was that main functionality of the application was more important than cleaning up the code. Because of this, only some of the pages are taking advantage of the universal stylesheet. Throughout sprint 6, we should be able to update the remaining pages with the universal stylesheet.
+One of the things that we realized throughout the Sprint was that main functionality of the application was more important than cleaning up the code. Because of this, only some of the pages are taking advantage of the universal stylesheet. Throughout Sprint 6, we should be able to update the remaining pages with the universal stylesheet.
 
 ### Filter Contacted Jobs
-As of now, the jobs that the user contacts are stored in firebase. Some additional structure of the database has to be completed to filter out the jobs, but the information is still there. Implementing the interface of the filtered jobs should be simple for sprint 6.
+As of now, the jobs that the user contacts are stored in firebase. Some additional structure of the database has to be completed to filter out the jobs, but the information is still there. Implementing the interface of the filtered jobs should be simple for Sprint 6.
 
 ### Comment Code
 For the user side, all of the code has been updated/commented for others to easily understand the code written. Still need to do some work commenting some of the backend code.
@@ -61,7 +61,7 @@ For the user side, all of the code has been updated/commented for others to easi
 We have run into some issues with text input components not behaving the same between IOS and Android. These issues seem to go both ways; with text inputs developed on the Android not being easily selectable on the IOS platform, and text inputs developed on the IOS not displaying typed text correctly on the Android side. We are adding this to the list of issues that will hopefully be corrected by the universal stylesheet.
 
 ### How to Keep Track of the User
-One of the issues that came up during this sprint was the issue of how we would be keeping track of the user when moving between scenes and components. Our initial idea was to use the universally unique UID associated with an user’s authentication profile. We still plan on doing this but are considering moving from a ‘baton passing’ methodology to a 
+One of the issues that came up during this Sprint was the issue of how we would be keeping track of the user when moving between scenes and components. Our initial idea was to use the universally unique UID associated with an user’s authentication profile. We still plan on doing this but are considering moving from a ‘baton passing’ methodology to a 
 
 ### Creating Homepage Cards
 When creating notification cards on our homepage via Firebase data, we ran into a problem with how to do this within an array. Our solution to this problem was then to create a method that would render the cards. This was done by putting all the card data/outline information into an array and then returning the array at the end of the method.
@@ -69,7 +69,7 @@ When creating notification cards on our homepage via Firebase data, we ran into 
 ## Projected Progress:
 
 ### Implement Matching Algorithm
-//dougwillWrite
+In this next Sprint we will be implementing one of the core functionalities of our app: the job matching algorithm. This algorithm is one of the driving concepts behind our app. It will take the responsibility of searching for candidates off the employer; and the burden of searching for jobs off the seeker. The algorithm will push job matches to job seekers based on threshold match levels set by the employer at the time of job posting. If the job seeker has more than the threshold for the skills required than they will receive a push notification asking if they want to contact the employer and the job will appear on their dashboard in the event they haphazardly dismiss the notification.
 
 ###Implement Skill Suggestion Algorithm
 //dougWillWrite
@@ -96,7 +96,7 @@ The user should only be displayed that jobs that are within the range that they 
 	
 ### Summary:
 
-Below is the burndown chart for sprint 5. Within this sprint came a lot of different issues that took more attention than we had hoped. This is what made us create more issues (bug fixes, etc) within the sprint that we then completed as we had discovered them. We also moved a number of issues to next sprint due to these unforeseen issues.
+Below is the burndown chart for Sprint 5. Within this Sprint came a lot of different issues that took more attention than we had hoped. This is what made us create more issues (bug fixes, etc) within the Sprint that we then completed as we had discovered them. We also moved a number of issues to next Sprint due to these unforeseen issues.
 
 ![alt text](https://github.com/grandjobs/grandjobs/blob/master/WIKI/sprint5burndown.PNG)
 _Figure 1: Sprint 5 Burndown Chart_
@@ -118,4 +118,4 @@ _Figure 1: Sprint 5 Burndown Chart_
 
 
 ## Conclusion:
-We lost a bit of momentum in Sprint 5 as the end of the semester approaches with all of us having many other projects and assignments to split our focus. We had a meeting with a potential employer that helped steer us in the right direction in terms of the type of skills we will be listing, and have been actively weaving together all of the parts of the app to move towards the finished product. As we wove separate components into the bigger picture we found and squashed numerous small bugs and began to polish critical points to provide a better user experience. Though we were able to make some significant progress with connecting the application with firebase, this has allowed us to come fairly close to the final version of our product. //I can finish or yall can idc
+We lost a bit of momentum in Sprint 5 as the end of the semester approaches with all of us having many other projects and assignments to split our focus. We had a meeting with a potential employer that helped steer us in the right direction in terms of the type of skills we will be listing, and have been actively weaving together all of the parts of the app to move towards the finished product. As we wove separate components into the bigger picture we found and squashed numerous small bugs and began to polish critical points to provide a better user experience. we were able to make some significant progress with connecting the application with Firebase which has allowed us to come fairly close to the final version of our product and are more than ready to finish tying up loose ends in Sprint 6!

@@ -114,6 +114,7 @@ _Figure 1: Sprint 5 Burndown Chart_
 ## Issues created for Sprint 6:
 * Re-create create listing page
 * Employer-side commenting
+* Filter job postings by distance
 
 
 ## Conclusion:

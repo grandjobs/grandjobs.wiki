@@ -71,7 +71,7 @@ When creating notification cards on our homepage via Firebase data, we ran into 
 ### Implement Matching Algorithm
 In this next Sprint we will be implementing one of the core functionalities of our app: the job matching algorithm. This algorithm is one of the driving concepts behind our app. It will take the responsibility of searching for candidates off the employer; and the burden of searching for jobs off the seeker. The algorithm will push job matches to job seekers based on threshold match levels set by the employer at the time of job posting. If the job seeker has more than the threshold for the skills required than they will receive a push notification asking if they want to contact the employer and the job will appear on their dashboard in the event they haphazardly dismiss the notification.
 
-###Implement Skill Suggestion Algorithm
+### Implement Skill Suggestion Algorithm
 Another core component to our app is our skill suggestion algorithm. One of the ways we seek to be different from other job searching applications is by taking the burden of flushing out the profile off the user. We believe this can be accomplished by using graph theory to analyze trends in our database of users. We can suggest skills to add to a profile based on skills that users with similar profiles have. Not having the actual format of the list of skills will make this somewhat difficult; however we should still be able to code up the core concepts of the algorithm.
 
 ### Create Listing Re-Vamp

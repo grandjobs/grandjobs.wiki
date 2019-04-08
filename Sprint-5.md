@@ -6,7 +6,7 @@ This report details the intended progress, progress reflection,  and problems en
 ## Intended Progress:
 
 ### Pushing and Pulling to/from Firebase
-For the employer side of the application, our goal was to implemented pushing the “create listing” page data to Firebase to then be pulled onto the employer homepage screen and displayed through cards. On the job seeker side we wanted to be able to display those listings on the user’s homepage.
+For the employer side of the application, our goal was to implement pushing the “create listing” page data to Firebase to then be pulled onto the employer homepage screen and displayed through cards. On the job seeker side we wanted to be able to display those listings on the user’s homepage.
 
 ### Employer Homepage Functionality
 The employer homepage layout was fully implemented within Sprint 4. However, within this Sprint the idea was to complete the functionality of the delete/edit buttons within the homepage notification cards. 

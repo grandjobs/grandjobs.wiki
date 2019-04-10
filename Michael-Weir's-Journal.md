@@ -130,5 +130,9 @@ Successfully loaded cards through a loop from Firebase data on employer homepage
 
 Implemented delete on the employer homepage based on the card id. Also fixed a few bug fixes with multiple cards of the same data showing on the home screen. Also worked on the poster and report.
 
+### 4/10/2019 (2 Hours)
 
-# Total: 94 Hours 
+Met with the team to work on coding locations of employers/seekers while gathering lat/lng values.
+
+
+# Total: 96 Hours 

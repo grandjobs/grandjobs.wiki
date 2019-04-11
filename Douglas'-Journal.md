@@ -118,4 +118,6 @@ Worked on figuring out how to pass the uid of a job seeker or an employer betwee
 ### 4/7/19 (7.5 hours)
 Worked extensively on various bug fixes and Firebase data integrations. Created our poster for project day and also worked on finishing up our report for Sprint 5.
 
-# TOTAL HOURS: 96.5
+### 4/10/19 (3.5 hours)
+Met with the team to discuss some Firebase topics. Also discussed desired usage/implementation of the global stylesheet. Also sorted out some location issues including a dropdown address suggestion input box (powered by Google), and also a latitude/longitude to address converter and vice versa. After the meeting I got started on writing on the skill suggestion algorithm. Mostly psuedocode as I am just trying to brute force out the functionality.
+# TOTAL HOURS: 100

@@ -121,4 +121,10 @@ Added a whole bunch of comments to my side of the code. Also started to work on 
 ### 04/04/2019 (4.0 Hours)
 User info page now pulls all user data from firebase. Data changed on the user side also updates firebase. Also some changes to the overall structure of the userinfopage.
 
-# Total: 94.75 Hours
+### 04/07/2019 (7.0 Hours)
+Jobs postings now pulled from firebase. Started to also create the 'contacted companies' child in the database. Also worked on the sprint report for the end of sprint 5.
+
+### 04/10/2019 (2.0 Hours)
+Weekly meeting with the team. Also worked managed to add a module where the user can type an address and be given a list of suggestions for that address. We can now also pull a lat and long value from those addresses.
+
+# Total: 103.75 Hours

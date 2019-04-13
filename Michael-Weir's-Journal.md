@@ -134,5 +134,12 @@ Implemented delete on the employer homepage based on the card id. Also fixed a f
 
 Met with the team to work on coding locations of employers/seekers while gathering lat/lng values.
 
+### 4/11/2019 (1 Hour)
 
-# Total: 96 Hours 
+Met with sponsor to demo the application and get any last minute additions/critiques.
+
+### 4/13/2019 (4 Hours)
+
+Began re-creating the employer create listing page. The page is now more properly formatted, just need to fix android bug fixes and create a bulleted description text input. Skills list has been added to create listing with a constraint of at least 3 skills. These skills are updated in the create listing section of firebase.
+
+# Total: 101 Hours 

@@ -127,4 +127,10 @@ Jobs postings now pulled from firebase. Started to also create the 'contacted co
 ### 04/10/2019 (2.0 Hours)
 Weekly meeting with the team. Also worked managed to add a module where the user can type an address and be given a list of suggestions for that address. We can now also pull a lat and long value from those addresses.
 
-# Total: 103.75 Hours
+### 04/11/2019 (3.0 Hours)
+Implemented the address suggestion into the user side. Now when the user selects an address from the drop down, the marker is updated on the displayed map.
+
+### 04/14/2019 (2.0 Hours)
+The map now has a transition animation when the user selects an address from the drop down. Contacted list is also now properly updated to firebase.
+
+# Total: 107.75 Hours

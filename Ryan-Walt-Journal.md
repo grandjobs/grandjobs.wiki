@@ -133,4 +133,7 @@ Implemented the address suggestion into the user side. Now when the user selects
 ### 04/14/2019 (2.0 Hours)
 The map now has a transition animation when the user selects an address from the drop down. Contacted list is also now properly updated to firebase.
 
-# Total: 107.75 Hours
+### 04/15/2019 (2.0 Hours)
+Job listings are now properly filtered between contacted and non contacted.
+
+# Total: 109.75 Hours

@@ -142,4 +142,8 @@ Met with sponsor to demo the application and get any last minute additions/criti
 
 Began re-creating the employer create listing page. The page is now more properly formatted, just need to fix android bug fixes and create a bulleted description text input. Skills list has been added to create listing with a constraint of at least 3 skills. These skills are updated in the create listing section of firebase.
 
-# Total: 101 Hours 
+### 4/17/2019 (6 Hours)
+
+Met with the team to discuss the finalization of the project and code together. Finished the create listing page and added auto complete for the company locations. Also got the lat and long from this function. Everything is updated to firebase.
+
+# Total: 107 Hours 

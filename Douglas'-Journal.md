@@ -120,4 +120,11 @@ Worked extensively on various bug fixes and Firebase data integrations. Created 
 
 ### 4/10/19 (3.5 hours)
 Met with the team to discuss some Firebase topics. Also discussed desired usage/implementation of the global stylesheet. Also sorted out some location issues including a dropdown address suggestion input box (powered by Google), and also a latitude/longitude to address converter and vice versa. After the meeting I got started on writing on the skill suggestion algorithm. Mostly psuedocode as I am just trying to brute force out the functionality.
-# TOTAL HOURS: 100
+
+### 4/11/19 (1 hour)
+Met with sponsor to review and demo app progress from a big picture standpoint. Sponsor pointed out some minor changes that needed to be made to the user account setup process. Talked about getting specific language from contact at GRCC for skills list to make an useful demonstration of skill suggestion algorithm.
+
+### 4/13/19 (2 hours)
+Spent a couple hours refactoring the skills suggestion algorithm to allow for multiple levels of matching capability. Still need to figure out a way to dynamically check all possible match levels for an user.
+
+# TOTAL HOURS: 103

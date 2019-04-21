@@ -150,8 +150,12 @@ Met with the team to discuss the finalization of the project and code together. 
 
 Went to project day to display our application.
 
+### 4/19/2019 (3 Hours)
+
+Fixed a few problems where data wasn't displaying correctly for an employer while creating a listing and finalized the screen templates.
+
 ### 4/20/2019 (6 Hours)
 
 Completed final fixes of creating listings. Also added the displays for users that contact an employer and their profile.
 
-# Total: 115.5 Hours 
+# Total: 118.5 Hours 

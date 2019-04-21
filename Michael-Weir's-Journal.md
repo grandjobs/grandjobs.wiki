@@ -146,4 +146,12 @@ Began re-creating the employer create listing page. The page is now more properl
 
 Met with the team to discuss the finalization of the project and code together. Finished the create listing page and added auto complete for the company locations. Also got the lat and long from this function. Everything is updated to firebase.
 
-# Total: 107 Hours 
+### 4/18/2019 (2.5 Hours)
+
+Went to project day to display our application.
+
+### 4/20/2019 (6 Hours)
+
+Completed final fixes of creating listings. Also added the displays for users that contact an employer and their profile.
+
+# Total: 115.5 Hours 

@@ -162,4 +162,8 @@ Completed final fixes of creating listings. Also added the displays for users th
 
 Misc. conversations and planning with the team. Completed the 4-5 sentence description for the program. Also added employment shift time and length of employment desired to replies.
 
-# Total: 121.5 Hours 
+### 4/22/2019 (1 Hour)
+
+Worked on the final presentation.
+
+# Total: 122.5 Hours 

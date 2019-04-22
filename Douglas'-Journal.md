@@ -127,4 +127,10 @@ Met with sponsor to review and demo app progress from a big picture standpoint. 
 ### 4/13/19 (2 hours)
 Spent a couple hours refactoring the skills suggestion algorithm to allow for multiple levels of matching capability. Still need to figure out a way to dynamically check all possible match levels for an user.
 
-# TOTAL HOURS: 103
+### 4/17/19 (3.5 hours)
+Met with the team to discuss strategy for end of the road deliverables. Also talked about remaining tasks we each planned on completing before the end of the project. Did some group coding working with more places where Firebase touches both sides of the app. After the meeting did some more work on the skills algorithm.
+
+### 4/18/19 (2 hours)
+Displayed our application for project day in Kennedy. While there did some tinkering with the database during lulls in traffic around our table.
+
+# TOTAL HOURS: 108.5

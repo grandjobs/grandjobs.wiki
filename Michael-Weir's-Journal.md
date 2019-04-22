@@ -158,4 +158,8 @@ Fixed a few problems where data wasn't displaying correctly for an employer whil
 
 Completed final fixes of creating listings. Also added the displays for users that contact an employer and their profile.
 
-# Total: 118.5 Hours 
+### 4/21/2019 (1 Hour)
+
+Misc. conversations and planning with the team. Completed the 4-5 sentence description for the program.
+
+# Total: 119.5 Hours 

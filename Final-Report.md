@@ -1,12 +1,12 @@
 ## Final Report
 Prepared by: Michael Weir, Douglas Wallin, Ryan Walt
 
-## Abstract:
+## Abstract
 The city of Grand Rapids is at a state where a large portion of the population is looking for jobs, while employers are also looking to hire. Unfortunately, there is an issue with connecting job seekers to employers in a fast, meaningful way. It is unclear why this issue is happening throughout the city, but there needs to be a simple way to get seekers and employers in contact with each other.
 
 The Grand Jobs application has the goal of connecting users and employers to each other based purely on skills and location. Each user defines themselves with a set of skills, while the employer creates a job and defines the sets of skills that they desire for that position. Users are then pushed jobs that they have a “skills match” with. Employer and user data is stored using Google’s Firebase platform. We use Firebase to handle static hosting, cloud functions, our realtime database, and user authentication.
 
-## Grand Jobs:
+## Grand Jobs
 
 Our application seeks to address several issues with the current job seeker/employer paradigm. It is true there are already many existing job seeking platforms, however almost all of them have barriers to entry that prevent users to getting involved, and furthermore have levels of complexity that intimidate users to not keep up to date on their profile.
 
@@ -15,35 +15,35 @@ When we say barriers to entry, we are talking about things that unintentionally 
 Our application solves these problems by paring down the signup process to just a phone number and a few basic questions (what shift do you want to work and for what term of employment). We also move many things from being mandated by the account setup process to the point of contact or being optional. These things set us apart from our competition.
 
 
-### React Native and Expo:
+### React Native and Expo
 
 Initially we were given the freedom to create the application in whatever we deemed necessary, with the focus being mainly on Android mobile users. We decided to look into other options in order to provide our sponsor with multiple implementations of our application that would be functional for both iOS and Android devices. Our project works with JavaScript through the React Native framework to avoid the necessity of creating two code bases (one for iOS and one for Android). Additionally, we used the Expo toolkit to help us have instant re-compilation of our application while testing and developing in conjunction with the Expo application. Expo also provides many useful libraries like easily-implementable push notifications which was critical to the development of our application.
 
-### Firebase, Back-end and Security:
+### Firebase, Back-end and Security
 
 For all of our backend server functions we chose to use Google’s Firebase suite. Firebase is a very cool technology that offers a plethora of server side technologies to bring a mobile app to life. They offer a free tier which made testing easy and accessible and a scalable pricing model for deployment which means that the app will be ready for production from a backend point of view. 
 
 The Firebase suite provided us with several invaluable tools to get right into development. We utilize their realtime database in conjunction with the reactivity of React Native to display the latest synchronous data in our application. We use their static hosting functionality to store our captcha page for our phone only sign in; and we also utilize their authentication tools for both our job seeker and employer sign in solutions. Lastly in the event that this app goes to further development, Firebase offers even more tools to take this app to the next level: cloud functions, crashlytics, performance metrics, and many more
 
-### Bus Route Data:
+### Bus Route Data
 
 As one of the features of our app we allow job seekers to specify bus routes that they have access to. In the event that an user does not have a car but does have access to buses, this will allow us to match them with jobs that may be out of range from their home but in range of a bus stop they have access to.
 
 We do this by maintaining a record of all bus stops in Firebase with their latitude and longitude sorted by the route that they are tied to. We were able to get this data via a database of public transit data located at https://transitfeeds.com/.
 
-### Google Maps:
+### Google Maps
 
 Google maps is used in a few different places for a few different reasons throughout our application. The first use is for the user to view where they want to set their home location on the map. This usage is also repeated later in the application with the job listings. When a user wants to view the information on a job posting, they are again able to see where the job is located on the map. Google Maps is also used for address autocomplete for both the user and employers. This helps us grab the latitude and longitude positions for any location typed into the application, and it helps us guarantee that the user will be entering a valid address. 
 
-### Front-end Application:
+### Front-end Application
 
 The front end components are developed through JavaScript and CSS. Because we were using react native, many of the “modules” that are found throughout the application are already designed by another developer. This can be seen with things like the maps and scrollable cards. The ability to modify these modules is always available throughout CSS. 
 
-### Performance:
+### Performance
 
 Along with creating a fully functional mobile application, one of our main goals was to have a complete, dependable performance. With the completion of our functionality came the requirement that it was dependable for every user, no matter the device. Our application supports all iOS and Android devices where screen size is a non-issue. When creating our components, we wanted to make sure that all users would be able to interact with them appropriately and experience full functionality. Our fonts and component sizes are appropriately chosen in order for the majority of users to be able to experience full performance. Our login authentication and pages for both a job seeker and employer are crash-free and dependable with auto refreshing homepages and reliable navigation swiping/pressing. 
 
-### UI Design:
+### UI Design
 
 With our project being a proof of concept, our application’s main focus is on functionality. We choose to have a simplistic UI and sidebar navigation. Each screen is composed of a css stylesheet that is consistent throughout the application to avoid any confusion for the user. Each screen consists of containers that are responsible for maintaining the components within a view. These containers allow the application to display properly on any device, due to the our implementation of scroll views and screen dimensions. Scroll views allow the user to scroll-and-drag through our pages which prevent any components from being cut off of a screen. Using percentage screen dimensions, our components are consistent with each sized screen such as an iPhone 4 to an iPhone X. For both the job seeker and employer, we dynamically display cards with information from our database. These can be modified and deleted through our edit and dismiss buttons. 
 
@@ -53,7 +53,7 @@ The seekers main pages are built out of cards. These cards are always scrollable
 
 During the account setup, the user is presented with text boxes, interactive labels, maps, and swipeable pages. While these are not the most visually pleasing elements that could have been in the application, it still meets the goal of having a function, simple UI. 
 
-### Areas of Technical Growth:
+### Areas of Technical Growth
 
 ### Michael: 
 
@@ -83,7 +83,7 @@ Another thing that I learned from this project was how to work with a team of de
 
 Lastly I learned a great deal about Github and the git workflow. As a solo developer I had never really used git for version control because I didn’t need to. I was able to develop what I wanted to develop, when I wanted to develop it, and how I wanted. Version control software was not necessary because I was comfortable in my own space. Working with the team on this collaborative effort I learned how to use git, make branches for different features, and make pull requests to effectively merge into a codebase developed by others without stepping on anyone's toes.
 
-## Software Engineering Code of Ethics and Professional Practice:
+## Software Engineering Code of Ethics and Professional Practice
 
 ### 1.01. Accept full responsibility for their own work.
 
@@ -118,11 +118,11 @@ With every sprint report, we included informative documentation that was accurat
 With the implementation of Firebase, Google Maps, React Native and Expo, we improved our understanding of each software and referenced each related documentation when needed.
 
 
-## Teamwork Reflection:
+## Teamwork Reflection
 
 Every week our team would meet for a couple hours in order to talk about what each member is currently working on and what each member wants to achieve. Along with these meetings, we were able to meet with our sponsor at least once a sprint in order to keep up to date on what functionalities are to be implemented. When we were unable to meet in person, we were in constant contact within our slack channel where all members would respond within 24 hours of a message. A lot of our success comes from the initial meetings we had together. This is where we decided where each member should focus on the project; such as Ryan on the job seeking aspects of the application, Michael on the employer aspects, and Douglas on the backend database management and login information. With allocating each member with a specific task for the project, as well as weekly whiteboard meetings, we were able to create a successful capstone project. 
 
-## Conclusion:
+## Conclusion
 
 This semester, Our team was able to develop a fully-functional job seeking application based solely on a user’s skills and phone number. This application includes a login for an employer to create listings and review listing replies. Utilizing the React Native framework, our application is fully implementable for both the iOS and Android devices. Utilizing the Google technology Firebase, we implemented a expandable, real-time, cloud based back-end database where all login and user information is stored and handled. With the implementation of the Google Maps API, our application retrieves the user's location based on input or a drop of a map pin. Our application is then able to show a user the distance and most optimal bus routes to a job listing. Our application is a proof of concept; where we demonstrate that with just a phone number and the most basic of profiles, you can bridge the gap of job seekers and help-seeking employers.
 

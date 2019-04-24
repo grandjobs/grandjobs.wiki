@@ -133,4 +133,7 @@ Met with the team to discuss strategy for end of the road deliverables. Also tal
 ### 4/18/19 (2 hours)
 Displayed our application for project day in Kennedy. While there did some tinkering with the database during lulls in traffic around our table.
 
-# TOTAL HOURS: 108.5
+### 4/21/19 (5 hours)
+Totally rewired the authentication/setup user flows to reflect the changes proposed by our sponsor at the last meeting. Took a few hours to comb through files cleaning up code, deleting redundant imports, and renamed several files to reflect the new flows.
+
+# TOTAL HOURS: 113.5

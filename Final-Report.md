@@ -55,7 +55,9 @@ During the account setup, the user is presented with text boxes, interactive lab
 
 ### Areas of Technical Growth:
 
-Michael: Reading through documentation on each of the technologies we used, I was able to familiarize myself enough to then grow my knowledge based on my own experiences. For example, at the initial date of the project I was unsure on how to properly use react native. While researching through documentation and other implementation uses of the framework, I was able to begin progress on the mobile application. With each sprint, I learned several new functions of react native that I did not know prior by testing, implementing libraries and trial and error. 
+### Michael: 
+
+Reading through documentation on each of the technologies we used, I was able to familiarize myself enough to then grow my knowledge based on my own experiences. For example, at the initial date of the project I was unsure on how to properly use react native. While researching through documentation and other implementation uses of the framework, I was able to begin progress on the mobile application. With each sprint, I learned several new functions of react native that I did not know prior by testing, implementing libraries and trial and error. 
 
 For the first several sprints, we focused mainly on the navigation and page layouts of each screen. I researched different types of UI and experimented with several implementations. Ultimately we decided on a sidebar navigation through the use of a react-native library.
 
@@ -63,13 +65,17 @@ Before this semester, I had no prior experience with JavaScript or Expo. With Ja
 
 Creating sprint reports and presentations as well as actively journalling all progress  made on the application has helped me develop my technical documentation skills and communication skills.
 
-Ryan: React Native is a platform that was completely foreign to me before the start of this project. Now, it is a framework that I feel very comfortable working with. I am far from being fluent with the platform, but I can definitely work through problems in an efficient manner. I now plan on using react native to develop mobile applications in the future.
+### Ryan: 
+
+React Native is a platform that was completely foreign to me before the start of this project. Now, it is a framework that I feel very comfortable working with. I am far from being fluent with the platform, but I can definitely work through problems in an efficient manner. I now plan on using react native to develop mobile applications in the future.
 
 One of the languages that I had very minimal experience with was javascript. Because React Native is so heavily influenced with javascript, I became very familiar with the inner workings with javascript. It is not my most prefered language, but it is now a language that I feel comfortable working in. 
 
 Another thing that I improved on over time was git usage. I normally work with all personal projects in git, but that is only me as the only person on the repo. Working with others in this repo helped me handle merge conflicts in a much faster manner. I also now plan on using zenhub for future projects as well. It is a very powerful tool when it comes to project organization.
 
-Douglas: Working on this project I have grown as a software developer a great deal. Right from the start we started working in a framework that I had no experience with: React Native. This was my first time ever developing a mobile app so not only did I have to learn about mobile applications functionality, but I also had to learn the React way of programming using components and the associate lifecycle methods. We also used Expo to work in for smooth testing and live updates which was another technology I had never used and had to get familiar with.
+### Douglas:
+
+Working on this project I have grown as a software developer a great deal. Right from the start we started working in a framework that I had no experience with: React Native. This was my first time ever developing a mobile app so not only did I have to learn about mobile applications functionality, but I also had to learn the React way of programming using components and the associate lifecycle methods. We also used Expo to work in for smooth testing and live updates which was another technology I had never used and had to get familiar with.
 
 React Native uses Javascript primarily, which is a language I only had a base level experience with. In the course of development I became very comfortable with Javascript syntax and common functions. It is still not my preferred language but I would say that I am now capable of being a Javascript developer.
 

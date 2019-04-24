@@ -166,4 +166,8 @@ Misc. conversations and planning with the team. Completed the 4-5 sentence descr
 
 Worked on the final presentation.
 
-# Total: 122.5 Hours 
+### 4/24/2019 (5 Hours)
+
+Worked on the final report and video demonstration to complete our project.
+
+# Total: 127.5 Hours 

@@ -77,23 +77,37 @@ Another thing that I learned from this project was how to work with a team of de
 
 Lastly I learned a great deal about Github and the git workflow. As a solo developer I had never really used git for version control because I didn’t need to. I was able to develop what I wanted to develop, when I wanted to develop it, and how I wanted. Version control software was not necessary because I was comfortable in my own space. Working with the team on this collaborative effort I learned how to use git, make branches for different features, and make pull requests to effectively merge into a codebase developed by others without stepping on anyone's toes.
 
-### Software Engineering Code of Ethics and Professional Practice:
+## Software Engineering Code of Ethics and Professional Practice:
 
-1.01. Accept full responsibility for their own work.
+### 1.01. Accept full responsibility for their own work.
+
 Work is documented through journaling each contribution made to the project, as well as commits to the github repository. Each member of Grand Jobs acknowledges each others work contributions for each sprint completed. 
-2.05. Keep private any confidential information gained in their professional work, where such confidentiality is consistent with the public interest and consistent with the law.
-All confidential information (passwords, emails, phone numbers) gathered through our work on Grand Jobs is secured safely in our Firebase database. This is consistent throughout the application and is within public interest. 
-3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
+
+### 2.05. Keep private any confidential information gained in their professional work, where such confidentiality is consistent with the public interest and consistent with the law.
+
+All confidential information (passwords, emails, phone numbers) gathered through our work on Grand Jobs is secured safely in our Firebase database. This is consistent throughout the application and is within public interest.
+ 
+### 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
+
 While creating every issue, we ensured that each objective was achievable while meeting all of our requirement goals.
-3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
+
+### 3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
+
 With each new functionality, we tested possible scenarios where a user may experience issues and fixed them accordingly. The software was then reviewed and documented to show how each snippet of code works.
-3.11. Ensure adequate documentation, including significant problems discovered and solutions adopted, for any project on which they work.
+
+### 3.11. Ensure adequate documentation, including significant problems discovered and solutions adopted, for any project on which they work.
+
 The source code for the project is adequately documented in order to show the solutions adopted.
-7.04. Review the work of others in an objective, candid, and properly-documented way.
+
+### 7.04. Review the work of others in an objective, candid, and properly-documented way.
+
 With multiple peer evaluations, we reviewed all contributions for each group member. Along with this, at least once a week we would meet and talk together on what we were working on currently and what we plan on creating. 
-8.03. Improve their ability to produce accurate, informative, and well-written documentation.
+
+### 8.03. Improve their ability to produce accurate, informative, and well-written documentation.
+
 With every sprint report, we included informative documentation that was accurate for the current state of the project.
-8.04. Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
+
+### 8.04. Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
 
 With the implementation of Firebase, Google Maps, React Native and Expo, we improved our understanding of each software and referenced each related documentation when needed.
 

@@ -53,7 +53,7 @@ The seekers main pages are built out of cards. These cards are always scrollable
 
 During the account setup, the user is presented with text boxes, interactive labels, maps, and swipeable pages. While these are not the most visually pleasing elements that could have been in the application, it still meets the goal of having a function, simple UI. 
 
-### Areas of Technical Growth
+## Areas of Technical Growth
 
 ### Michael: 
 
